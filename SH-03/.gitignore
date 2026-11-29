@@ -1,0 +1,10 @@
+# Binary media outputs archived to Google Drive (1mlAlS_xpEn11gUGyKi_zuQiDZ0Co9Ay9)
+masters/
+stems/
+plates/
+*.mp4
+*.wav
+*.m4a
+*.aac
+*.tmp
+__pycache__/

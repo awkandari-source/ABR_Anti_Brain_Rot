@@ -1,0 +1,889 @@
+{
+  "manifest_version": "ABR-AG-SOP-v2.1",
+  "batch_id": "SH-03",
+  "batch_title": "Tactile Crafts, Deep Time & Screen-Free Rest \u2014 Shorts",
+  "channel_handle": "@ABR-AntiBrainRot",
+  "channel_id": "UCf2NyjoPIzR9j7Vt3C6Sqcw",
+  "storefront_url": "https://awkandari-source.github.io/ABR_Anti_Brain_Rot/",
+  "drive_root_folder_id": "1mlAlS_xpEn11gUGyKi_zuQiDZ0Co9Ay9",
+  "target_format": "youtube_shorts_vertical",
+  "global_standards": {
+    "video": {
+      "resolution": "1080x1920",
+      "aspect_ratio": "9:16",
+      "fps": 30,
+      "codec": "libx264",
+      "profile": "high",
+      "level": "4.2",
+      "pix_fmt": "yuv420p",
+      "x264_params": "8x8dct=1:cabac=1:ref=4:bframes=2",
+      "color_space": "bt709",
+      "field_order": "progressive",
+      "movflags": "+faststart",
+      "max_cuts_per_short": 4,
+      "min_shot_duration_sec": 9.0,
+      "motion_style": "slow_linear_push_or_pan_only"
+    },
+    "audio": {
+      "codec": "aac",
+      "profile": "LC",
+      "bitrate": "384k",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "music_policy": "STRICT_ZERO_MUSIC",
+      "music_detected_required": false,
+      "integrated_lufs_target": -14.0,
+      "lufs_tolerance": 0.3,
+      "true_peak_max_dbtp": -1.5,
+      "limiter_ceiling": 0.72,
+      "sfx_bed_relative_db": -26.0,
+      "min_voice_over_foley_separation_db": 30.0,
+      "chk07_dead_air_gate": {
+        "max_internal_silence_ms": 350,
+        "silence_noise_floor_db": -42,
+        "min_speech_duty_cycle": 0.86
+      }
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "SH03_E01_KanawaTsugi_45s",
+      "index": 1,
+      "pillar": "tactile_crafts_and_slow_physics",
+      "title": "How Japanese Woodworkers Lock Beams Without Nails or Glue #shorts",
+      "duration_target_sec": 45,
+      "publish_at_utc": "2026-12-31T15:00:00Z",
+      "funnel_target": null,
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLeHDZfHy-UxM"
+      ],
+      "sleep_profile": {
+        "enabled": false
+      },
+      "plates": [
+        "SH03_E01_shot1.jpg",
+        "SH03_E01_shot2.jpg",
+        "SH03_E01_shot3.jpg",
+        "SH03_E01_shot4.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 12,
+          "motion": "pan_right",
+          "prompt": "Macro 9:16 vertical shot of a Japanese carpenter hand-planing hinoki cedar, thin translucent wood ribbon curling slowly, natural workshop daylight, slow lateral tracking."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 12,
+          "motion": "hold_micro_push",
+          "prompt": "Extreme macro close-up of interlocking kanawa-tsugi scarf joint geometry carved into cedar beam ends, crisp chisel bevels, static tripod hold."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 11,
+          "motion": "push_in",
+          "prompt": "Slow-motion vertical close-up of two carved cedar joints sliding together horizontally and locking flush without fasteners, gentle push-in."
+        },
+        {
+          "shot": 4,
+          "duration_sec": 10,
+          "motion": "tilt_up",
+          "prompt": "Wide calm vertical view of traditional timber temple eaves supported by interlocking joinery in soft afternoon light, slow upward tilt."
+        }
+      ],
+      "sfx_stems": [
+        "dry_hand_plane_wood_shaving.wav",
+        "cedar_timber_slide_and_lock_click.wav",
+        "quiet_woodshop_room_tone.wav"
+      ],
+      "narration_hook": "Two pieces of cedar, carved with hand chisels, lock together tightly enough to hold up a temple roof for centuries.",
+      "state": "QA_VERIFIED",
+      "word_count": 104,
+      "qa_metrics": {
+        "file_size_mb": 17.95,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 381.1,
+        "duration_sec": 45.0,
+        "shot_count": 4,
+        "min_shot_duration_sec": 10.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.8,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -68.0,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 51.5,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 231.3,
+          "max_overall_silence_ms": 231.3,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9025,
+          "speech_duty_cycle_pct": 90.25,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 227.8,
+          "max_overall_silence_ms": 227.8,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9077,
+          "speech_duty_cycle_pct": 90.77,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": false,
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1jwbOSV2A7L2s69B2mUN7i1jreD6_HCNG",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1jwbOSV2A7L2s69B2mUN7i1jreD6_HCNG",
+        "files": {
+          "master_mp4": "12eqexn01fX9jbLdx4J9xoZiJ218vCj2F",
+          "voice_wav": "13xAVJPLQHyJT_XHILHUYNtTAIcabxDFo",
+          "sfx_bed_wav": "1XTkyE4gsgIOiy-UC_nCR8oN2VXcgfuat",
+          "foley_ducked_wav": "1CqT-mkyXJ6mA7wGGBoSC3kMrkO5nfRqk",
+          "gate_audit_json": "1CJaG_mc7fiPatfK8B_sYn24UnKvTrjTJ",
+          "asset_manifest_json": "1o8vCM4DfKbICsq5QJ6QLn9Hxyl4kYWr_",
+          "script_txt": "1x3mllDzeUlxbruv_nQ_HnuZqmW-W4rnW"
+        }
+      }
+    },
+    {
+      "asset_id": "SH03_E02_WatchEscapement_45s",
+      "index": 2,
+      "pillar": "tactile_crafts_and_slow_physics",
+      "title": "Inside the Tiny Brass Heart That Beats 5 Times a Second #shorts",
+      "duration_target_sec": 45,
+      "publish_at_utc": "2027-01-01T15:00:00Z",
+      "funnel_target": null,
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLeHDZfHy-UxM"
+      ],
+      "sleep_profile": {
+        "enabled": false
+      },
+      "plates": [
+        "SH03_E02_shot1.jpg",
+        "SH03_E02_shot2.jpg",
+        "SH03_E02_shot3.jpg",
+        "SH03_E02_shot4.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 12,
+          "motion": "hold_micro_push",
+          "prompt": "Extreme macro 9:16 vertical shot of a mechanical watch balance wheel and blued-steel hairspring oscillating smoothly, warm tungsten bench light, steady hold."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 11,
+          "motion": "push_in",
+          "prompt": "Macro close-up of ruby pallet fork jewels engaging brass escape wheel teeth in slow rhythmic motion, subtle zoom-in."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 11,
+          "motion": "pan_down",
+          "prompt": "Close-up of watchmaker brass tweezers lowering a polished gear bridge onto a mechanical movement plate, slow vertical pan."
+        },
+        {
+          "shot": 4,
+          "duration_sec": 11,
+          "motion": "pull_back",
+          "prompt": "Macro shot of an open-caseback mechanical watch ticking steadily on a dark leather mat, soft directional lighting."
+        }
+      ],
+      "sfx_stems": [
+        "mechanical_watch_escapement_5hz_isolated.wav",
+        "delicate_brass_gear_mesh_foley.wav"
+      ],
+      "narration_hook": "Every second you read on a mechanical watch is sliced into five tiny fractions by a spring thinner than a human hair.",
+      "state": "QA_VERIFIED",
+      "word_count": 105,
+      "qa_metrics": {
+        "file_size_mb": 19.83,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 380.9,
+        "duration_sec": 45.0,
+        "shot_count": 4,
+        "min_shot_duration_sec": 11.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.8,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -67.6,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 51.1,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 232.9,
+          "max_overall_silence_ms": 232.9,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9061,
+          "speech_duty_cycle_pct": 90.61,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 228.2,
+          "max_overall_silence_ms": 228.2,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9214,
+          "speech_duty_cycle_pct": 92.14,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": false,
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1vJFLoUss0fmnpTG8lLWVMGKo3iqcKMtS",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1vJFLoUss0fmnpTG8lLWVMGKo3iqcKMtS",
+        "files": {
+          "master_mp4": "1BcRC7cQOmNec3Wn_jAhQ5HZ21fIh-Erq",
+          "voice_wav": "1C1xbiYmeZw0s_MwL0n6Qk4L5yjenxLCv",
+          "sfx_bed_wav": "1miTMAUD9lfiAbIxjzAlMYumPLGF5sT1O",
+          "foley_ducked_wav": "17-DKpd6NK39_evee32il7xKdN40mn2v4",
+          "gate_audit_json": "1zpNI-uVWoGZ544VdxQN6-R4cR82f4NW5",
+          "asset_manifest_json": "1EwiOfNV8lE8yKjdvKdyNla6JkENqNIKS",
+          "script_txt": "1gtKHWbrx-YjgwVwSwnUDDV1CgDp7tAdF"
+        }
+      }
+    },
+    {
+      "asset_id": "SH03_E03_GreenlandShark_50s",
+      "index": 3,
+      "pillar": "earths_slowest_clocks_funnel",
+      "title": "The 400-Year-Old Arctic Shark That Swims at 1 MPH #shorts",
+      "duration_target_sec": 50,
+      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "funnel_target": "Earths_Slowest_Clocks_Playlist",
+      "funnel_playlist_id": "PLdWSOapYjkZc",
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLdWSOapYjkZc"
+      ],
+      "sleep_profile": {
+        "enabled": false
+      },
+      "plates": [
+        "SH03_E03_shot1.jpg",
+        "SH03_E03_shot2.jpg",
+        "SH03_E03_shot3.jpg",
+        "SH03_E03_shot4.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 14,
+          "motion": "pan_left",
+          "prompt": "Deep Arctic underwater 9:16 vertical shot of a Greenland shark gliding slowly through dark slate-blue water beneath sea ice, minimal particulate drift, slow tracking."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 12,
+          "motion": "hold_micro_push",
+          "prompt": "Close-up underwater profile of the shark's weathered gray skin and slow tail sweep in dim polar light, steady camera."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 12,
+          "motion": "tilt_up",
+          "prompt": "Vertical view looking upward through deep cold ocean water toward pale fractured Arctic ice pack above, gentle upward drift."
+        },
+        {
+          "shot": 4,
+          "duration_sec": 12,
+          "motion": "pull_back",
+          "prompt": "Wide serene underwater shot of the Greenland shark disappearing slowly into deep ocean twilight, slow fade."
+        }
+      ],
+      "sfx_stems": [
+        "deep_low_frequency_ocean_current.wav",
+        "muffled_underwater_hydrophone_ambience.wav"
+      ],
+      "narration_hook": "Moving at less than one mile per hour in near-freezing water, this shark takes a century and a half just to reach adulthood.",
+      "state": "QA_VERIFIED",
+      "word_count": 116,
+      "qa_metrics": {
+        "file_size_mb": 20.19,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 378.1,
+        "duration_sec": 50.0,
+        "shot_count": 4,
+        "min_shot_duration_sec": 12.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.6,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -67.4,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 50.9,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 50.0,
+          "max_internal_silence_ms": 231.7,
+          "max_overall_silence_ms": 231.7,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9164,
+          "speech_duty_cycle_pct": 91.64,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 50.0,
+          "max_internal_silence_ms": 227.7,
+          "max_overall_silence_ms": 227.7,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9243,
+          "speech_duty_cycle_pct": 92.43,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": false,
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1B5jf2yGagO4v-exT2FukPpRBiQoZHGV4",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1B5jf2yGagO4v-exT2FukPpRBiQoZHGV4",
+        "files": {
+          "master_mp4": "1l5XPTtmkHmvSGy3M7ivhwo_Ad7vJk7Oz",
+          "voice_wav": "1G3DX9FCTxOZd6LbJDJe7rRszvDtK6MgT",
+          "sfx_bed_wav": "1_jOWufyOcPi_9_I1kG7aTSlaEemJhUAZ",
+          "foley_ducked_wav": "1DjhVXsbuZUt1u0w1jxf3_ainY7cdz6w-",
+          "gate_audit_json": "1W1Theo2MFh02-_3c2mFfeyC8dMGngFsR",
+          "asset_manifest_json": "1GyTt3kVwuzLKYR1PxrzMphBazlOe4LLY",
+          "script_txt": "1bzJnyTLF7ef_zjxiJ7zPSz-yDSuX6UqP"
+        }
+      }
+    },
+    {
+      "asset_id": "SH03_E04_JumpCutEyes_45s",
+      "index": 4,
+      "pillar": "attention_and_media_literacy",
+      "title": "What a 2-Second Video Cut Actually Does to Your Eyes #shorts",
+      "duration_target_sec": 45,
+      "publish_at_utc": "2027-01-03T15:00:00Z",
+      "funnel_target": "_H5X8Wmprds",
+      "funnel_video_url": "https://www.youtube.com/watch?v=_H5X8Wmprds",
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLSpo6LDB5RsE"
+      ],
+      "sleep_profile": {
+        "enabled": false
+      },
+      "plates": [
+        "SH03_E04_shot1.jpg",
+        "SH03_E04_shot2.jpg",
+        "SH03_E04_shot3.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 15,
+          "motion": "hold_micro_push",
+          "prompt": "Unbroken 9:16 vertical shot of steady gentle rain creating concentric ripples on a dark forest pond, overcast natural light, locked tripod."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 15,
+          "motion": "push_in",
+          "prompt": "Continuous slow close-up of raindrops dripping off a fern frond into still water, shallow depth of field, zero cuts."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 15,
+          "motion": "pull_back",
+          "prompt": "Wide unbroken vertical view across a calm mist-covered lake surface under soft rain, slow steady pull-back."
+        }
+      ],
+      "sfx_stems": [
+        "gentle_rain_on_still_pond_water.wav",
+        "soft_foliage_drip_foley.wav"
+      ],
+      "narration_hook": "Every time a video cuts to a new angle, your eyes perform a rapid reset that keeps your nervous system on alert.",
+      "state": "QA_VERIFIED",
+      "word_count": 115,
+      "qa_metrics": {
+        "file_size_mb": 20.03,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 380.2,
+        "duration_sec": 45.0,
+        "shot_count": 3,
+        "min_shot_duration_sec": 15.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.8,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -68.9,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 52.4,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 220.1,
+          "max_overall_silence_ms": 220.1,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9045,
+          "speech_duty_cycle_pct": 90.45,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 206.5,
+          "max_overall_silence_ms": 206.5,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9156,
+          "speech_duty_cycle_pct": 91.56,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": false,
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1ok0LEU3YFpuiyrsnrvbwotLMgWwzqXZt",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1ok0LEU3YFpuiyrsnrvbwotLMgWwzqXZt",
+        "files": {
+          "master_mp4": "1G0yBirCuiQElfJ872sKtbX6Bgr3HJIUY",
+          "voice_wav": "18C-aEBcIbEEj8B6CleE97zNMCGq1gmvH",
+          "sfx_bed_wav": "1SVVBbsHEJl_hFdd7FyFAUXVBXl7SNpMb",
+          "foley_ducked_wav": "1iSB03Od4qywB-ThsQ3W7MllaHq7e2EVL",
+          "gate_audit_json": "12J0TneiZX7KYCGQOzPsg2OGa6jFlY9BB",
+          "asset_manifest_json": "12TQFmIiI9IFICwv-2G55cVILc9b1VjYo",
+          "script_txt": "1kfO4SFJEsnQwAwb-tWQ72YdW_nSn_2m1"
+        }
+      }
+    },
+    {
+      "asset_id": "SH03_E05_QuietPausesMemory_45s",
+      "index": 5,
+      "pillar": "attention_and_media_literacy",
+      "title": "Why 2 Minutes of Quiet Screen-Free Rest Locks In Memory #shorts",
+      "duration_target_sec": 45,
+      "publish_at_utc": "2027-01-04T15:00:00Z",
+      "funnel_target": "G-bjoXHPNwg",
+      "funnel_video_url": "https://www.youtube.com/watch?v=G-bjoXHPNwg",
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLSpo6LDB5RsE"
+      ],
+      "sleep_profile": {
+        "enabled": false
+      },
+      "plates": [
+        "SH03_E05_shot1.jpg",
+        "SH03_E05_shot2.jpg",
+        "SH03_E05_shot3.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 15,
+          "motion": "hold_micro_push",
+          "prompt": "Unbroken 9:16 vertical wide shot of low morning mist drifting slowly through a quiet pine valley at dawn, locked tripod."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 15,
+          "motion": "pan_down",
+          "prompt": "Slow vertical pan across sunlit dew drops resting on pine needles in still morning air, natural soft contrast."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 15,
+          "motion": "push_in",
+          "prompt": "Calm vertical view of golden early sunlight filtering slowly through tall conifer trunks as mist clears, steady hold."
+        }
+      ],
+      "sfx_stems": [
+        "soft_pine_valley_breeze.wav",
+        "distant_single_songbird_ambience.wav"
+      ],
+      "narration_hook": "When you remove constant screen stimulation for even two minutes, your brain switches into the network that consolidates memory.",
+      "state": "QA_VERIFIED",
+      "word_count": 108,
+      "qa_metrics": {
+        "file_size_mb": 23.0,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 380.3,
+        "duration_sec": 45.0,
+        "shot_count": 3,
+        "min_shot_duration_sec": 15.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.8,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -68.6,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 52.1,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 214.9,
+          "max_overall_silence_ms": 214.9,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9092,
+          "speech_duty_cycle_pct": 90.92,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 45.0,
+          "max_internal_silence_ms": 206.8,
+          "max_overall_silence_ms": 206.8,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9238,
+          "speech_duty_cycle_pct": 92.38,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": false,
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1uuEG6R26udEGVpcoqZEz2lzISSLjzOtr",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1uuEG6R26udEGVpcoqZEz2lzISSLjzOtr",
+        "files": {
+          "master_mp4": "1W4cy-K0o2hNqyrq_2Q4E_MrNDeIlfdcm",
+          "voice_wav": "1pYWWtMl1reESgX8UEiHgtIbkoaNAeMdC",
+          "sfx_bed_wav": "1y-LoIo7erUYPXaZPTGwiJKZYjtJiypEf",
+          "foley_ducked_wav": "1csHenwphN3FrArbmxCu5Np8aC9SYT9N6",
+          "gate_audit_json": "14aP0adzzezOKz-IVzpWDJYLKY_cyw4yu",
+          "asset_manifest_json": "1NaRYb-gVamJPdgr28xActJT_tf0fw4Fg",
+          "script_txt": "1ntEQ9xo35LmTrK0bPL4QjlSPVHh2ZEzL"
+        }
+      }
+    },
+    {
+      "asset_id": "SH03_E06_HedgehogWinterNest_50s",
+      "index": 6,
+      "pillar": "childrens_bedtime_sub1900k",
+      "title": "How a Little Hedgehog Builds Its Cozy Winter Nest (Bedtime Story) #shorts",
+      "duration_target_sec": 50,
+      "publish_at_utc": "2027-01-05T16:30:00Z",
+      "funnel_target": "180m_Sleep_Sanctuary_Playlist",
+      "funnel_playlist_id": "PLO3jEEgHm_Iw",
+      "playlist_ids": [
+        "PLUt7V0-ta200",
+        "PLEyZbMU0SV08",
+        "PLO3jEEgHm_Iw"
+      ],
+      "sleep_profile": {
+        "enabled": true,
+        "color_temp_max_k": 1850,
+        "luminance_decay_start_sec": 38,
+        "luminance_decay_end_sec": 50,
+        "target_final_luma_yavg_max": 28
+      },
+      "plates": [
+        "SH03_E06_shot1.jpg",
+        "SH03_E06_shot2.jpg",
+        "SH03_E06_shot3.jpg",
+        "SH03_E06_shot4.jpg"
+      ],
+      "visual_shots": [
+        {
+          "shot": 1,
+          "duration_sec": 13,
+          "motion": "push_in",
+          "prompt": "Dim warm-amber 1800K 9:16 vertical shot of a small European hedgehog on a mossy woodland floor at dusk gathering dry oak leaves, soft low-contrast storybook realism, slow push-in."
+        },
+        {
+          "shot": 2,
+          "duration_sec": 13,
+          "motion": "pan_right",
+          "prompt": "Warm sub-1900K close-up of the hedgehog carrying curled autumn oak leaves into the hollow of an old mossy log, gentle lateral pan."
+        },
+        {
+          "shot": 3,
+          "duration_sec": 12,
+          "motion": "hold_micro_push",
+          "prompt": "Interior dim amber view inside the hollow log as the hedgehog tucks dry leaves and moss around itself into a snug round nest, steady hold."
+        },
+        {
+          "shot": 4,
+          "duration_sec": 12,
+          "motion": "hold_static",
+          "prompt": "Very dim warm-amber dusk shot of the curled hedgehog resting peacefully inside its leaf nest as woodland light gradually dims toward sleep, locked tripod."
+        }
+      ],
+      "sfx_stems": [
+        "soft_dry_oak_leaf_rustle.wav",
+        "quiet_hedgehog_snuffle_foley.wav",
+        "faint_dusk_woodland_breeze.wav"
+      ],
+      "narration_hook": "Before the first frost arrives, a small woodland hedgehog spends the quiet evening gathering fallen oak leaves one by one.",
+      "state": "QA_VERIFIED",
+      "word_count": 116,
+      "qa_metrics": {
+        "file_size_mb": 34.09,
+        "resolution": "1080x1920",
+        "fps": "30/1",
+        "codec": "h264",
+        "profile": "High",
+        "level": 42,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "faststart": true,
+        "audio_codec": "aac",
+        "audio_sample_rate_hz": 48000,
+        "audio_channels": 2,
+        "audio_bitrate_kbps": 380.8,
+        "duration_sec": 50.0,
+        "shot_count": 4,
+        "min_shot_duration_sec": 12.0,
+        "master_integrated_lufs": -14.0,
+        "master_true_peak_dbtp": -2.8,
+        "voice_integrated_lufs": -14.0,
+        "foley_ducked_mean_db": -66.5,
+        "sfx_bed_lufs": -40.0,
+        "sfx_bed_relative_db": -26.0,
+        "voice_over_foley_separation_db": 50.0,
+        "music_detected": false,
+        "chk07_at_minus42db": {
+          "noise_floor_db": -42,
+          "duration_sec": 50.0,
+          "max_internal_silence_ms": 242.4,
+          "max_overall_silence_ms": 242.4,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9097,
+          "speech_duty_cycle_pct": 90.97,
+          "passed": true
+        },
+        "chk07_at_minus45db": {
+          "noise_floor_db": -45,
+          "duration_sec": 50.0,
+          "max_internal_silence_ms": 241.0,
+          "max_overall_silence_ms": 241.0,
+          "leading_silence_ms": 0.0,
+          "speech_duty_cycle": 0.9165,
+          "speech_duty_cycle_pct": 91.65,
+          "passed": true
+        },
+        "sleep_profile_audit": {
+          "enabled": true,
+          "color_temp_max_k_limit": 1850.0,
+          "mean_cct_kelvin": 1684.3,
+          "max_cct_kelvin": 1785.0,
+          "max_blue_channel": 1.68,
+          "luma_at_decay_start": 35.2,
+          "final_luma_yavg": 21.69,
+          "target_final_luma_yavg_max": 28.0,
+          "decay_monotonic": true,
+          "samples": [
+            {
+              "t_sec": 2.0,
+              "mean_r": 71.19,
+              "mean_g": 26.11,
+              "mean_b": 1.18,
+              "yavg": 33.89,
+              "cct_kelvin": 1655.0
+            },
+            {
+              "t_sec": 15.0,
+              "mean_r": 71.36,
+              "mean_g": 26.11,
+              "mean_b": 1.68,
+              "yavg": 33.97,
+              "cct_kelvin": 1650.0
+            },
+            {
+              "t_sec": 28.0,
+              "mean_r": 72.73,
+              "mean_g": 26.79,
+              "mean_b": 1.5,
+              "yavg": 34.73,
+              "cct_kelvin": 1650.0
+            },
+            {
+              "t_sec": 38.0,
+              "mean_r": 73.69,
+              "mean_g": 27.16,
+              "mean_b": 1.54,
+              "yavg": 35.2,
+              "cct_kelvin": 1650.0
+            },
+            {
+              "t_sec": 42.0,
+              "mean_r": 63.67,
+              "mean_g": 23.2,
+              "mean_b": 1.47,
+              "yavg": 30.24,
+              "cct_kelvin": 1675.0
+            },
+            {
+              "t_sec": 46.0,
+              "mean_r": 54.05,
+              "mean_g": 19.58,
+              "mean_b": 1.2,
+              "yavg": 25.58,
+              "cct_kelvin": 1725.0
+            },
+            {
+              "t_sec": 49.5,
+              "mean_r": 45.97,
+              "mean_g": 16.56,
+              "mean_b": 1.06,
+              "yavg": 21.69,
+              "cct_kelvin": 1785.0
+            }
+          ],
+          "passed": true
+        }
+      },
+      "qa_gates": {
+        "CHK-01_container_video_audio": true,
+        "CHK-02_duration_and_pacing": true,
+        "CHK-03_loudness_tp_separation": true,
+        "CHK-04_strict_zero_music": true,
+        "CHK-05_sleep_profile_visual": true,
+        "CHK-06_metadata_funnel_hygiene": true,
+        "CHK-07_dead_air_and_duty": true,
+        "QC_GATE_official_all_passed": true
+      },
+      "drive_archive": {
+        "batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+        "asset_folder_id": "1AmYHm3Z5S9yFN0GgIcBmvTVQ1wI5plG9",
+        "asset_folder_url": "https://drive.google.com/drive/folders/1AmYHm3Z5S9yFN0GgIcBmvTVQ1wI5plG9",
+        "files": {
+          "master_mp4": "1et8CYWaHjqWB2wk35HwJc85gEb3tsIYc",
+          "voice_wav": "127XJxkp8D-iu-m2ny34zglJxhrJa_fOg",
+          "sfx_bed_wav": "1udopw-RU_6Ba2CRJ1n3N2Rbq5HxSzXKH",
+          "foley_ducked_wav": "157FLjY7Li-vtKbQOSw-1vInOurJyhPhF",
+          "gate_audit_json": "1tOKUYsTz6cng_39xpB44_enEUD7j-mcn",
+          "asset_manifest_json": "1aAXR33j-GKmYXNB2PVCJPDnvLMAZEyYP",
+          "script_txt": "1hYTdeWeMlUdRFmTWdeWDayczAYrA6hBQ"
+        }
+      }
+    }
+  ],
+  "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+  "drive_batch_folder_url": "https://drive.google.com/drive/folders/16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn"
+}

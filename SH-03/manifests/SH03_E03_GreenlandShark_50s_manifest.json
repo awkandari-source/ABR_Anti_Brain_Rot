@@ -1,0 +1,76 @@
+{
+  "batch_id": "SH-03",
+  "asset_id": "SH03_E03_GreenlandShark_50s",
+  "title": "The 400-Year-Old Arctic Shark That Swims at 1 MPH #shorts",
+  "pillar": "earths_slowest_clocks_funnel",
+  "duration_target_sec": 50,
+  "publish_at_utc": "2027-01-02T15:00:00Z",
+  "funnel_target": "Earths_Slowest_Clocks_Playlist",
+  "playlist_ids": [
+    "PLUt7V0-ta200",
+    "PLdWSOapYjkZc"
+  ],
+  "word_count": 116,
+  "description": "Moving at less than one mile per hour in near-freezing water, this shark takes a century and a half just to reach adulthood.\n\nZero background music. Calm pacing. Continuous narration designed for deep focus and low-stimulation rest.\n\nFree Printable Parent Reset Kit & Calm Media Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/\nWatch the full Earth's Slowest Clocks Playlist: https://www.youtube.com/playlist?list=PLdWSOapYjkZc\nEvidence-Based Media & Sleep Shorts: https://www.youtube.com/playlist?list=PLUt7V0-ta200\n\nCatalog ID: SH03_E03_GreenlandShark_50s | Batch: SH-03 | Standard: ABR-AG-SOP-v2.1 (Strict Zero-Music)",
+  "state": "QA_VERIFIED",
+  "gates": {
+    "CHK-01_container_video_audio": true,
+    "CHK-02_duration_and_pacing": true,
+    "CHK-03_loudness_tp_separation": true,
+    "CHK-04_strict_zero_music": true,
+    "CHK-05_sleep_profile_visual": true,
+    "CHK-06_metadata_funnel_hygiene": true,
+    "CHK-07_dead_air_and_duty": true,
+    "QC_GATE_official_all_passed": true
+  },
+  "metrics": {
+    "file_size_mb": 20.19,
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "codec": "h264",
+    "profile": "High",
+    "level": 42,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "faststart": true,
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "audio_bitrate_kbps": 378.1,
+    "duration_sec": 50.0,
+    "shot_count": 4,
+    "min_shot_duration_sec": 12.0,
+    "master_integrated_lufs": -14.0,
+    "master_true_peak_dbtp": -2.6,
+    "voice_integrated_lufs": -14.0,
+    "foley_ducked_mean_db": -67.4,
+    "sfx_bed_lufs": -40.0,
+    "sfx_bed_relative_db": -26.0,
+    "voice_over_foley_separation_db": 50.9,
+    "music_detected": false,
+    "chk07_at_minus42db": {
+      "noise_floor_db": -42,
+      "duration_sec": 50.0,
+      "max_internal_silence_ms": 231.7,
+      "max_overall_silence_ms": 231.7,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9164,
+      "speech_duty_cycle_pct": 91.64,
+      "passed": true
+    },
+    "chk07_at_minus45db": {
+      "noise_floor_db": -45,
+      "duration_sec": 50.0,
+      "max_internal_silence_ms": 227.7,
+      "max_overall_silence_ms": 227.7,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9243,
+      "speech_duty_cycle_pct": 92.43,
+      "passed": true
+    },
+    "sleep_profile_audit": {
+      "enabled": false,
+      "passed": true
+    }
+  }
+}

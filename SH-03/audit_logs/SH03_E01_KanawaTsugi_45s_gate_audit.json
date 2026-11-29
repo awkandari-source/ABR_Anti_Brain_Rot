@@ -1,0 +1,174 @@
+{
+  "asset_id": "SH03_E01_KanawaTsugi_45s",
+  "state": "QA_VERIFIED",
+  "all_passed": true,
+  "gates": {
+    "CHK-01_container_video_audio": true,
+    "CHK-02_duration_and_pacing": true,
+    "CHK-03_loudness_tp_separation": true,
+    "CHK-04_strict_zero_music": true,
+    "CHK-05_sleep_profile_visual": true,
+    "CHK-06_metadata_funnel_hygiene": true,
+    "CHK-07_dead_air_and_duty": true,
+    "QC_GATE_official_all_passed": true
+  },
+  "metrics": {
+    "file_size_mb": 17.95,
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "codec": "h264",
+    "profile": "High",
+    "level": 42,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "faststart": true,
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "audio_bitrate_kbps": 381.1,
+    "duration_sec": 45.0,
+    "shot_count": 4,
+    "min_shot_duration_sec": 10.0,
+    "master_integrated_lufs": -14.0,
+    "master_true_peak_dbtp": -2.8,
+    "voice_integrated_lufs": -14.0,
+    "foley_ducked_mean_db": -68.0,
+    "sfx_bed_lufs": -40.0,
+    "sfx_bed_relative_db": -26.0,
+    "voice_over_foley_separation_db": 51.5,
+    "music_detected": false,
+    "chk07_at_minus42db": {
+      "noise_floor_db": -42,
+      "duration_sec": 45.0,
+      "max_internal_silence_ms": 231.3,
+      "max_overall_silence_ms": 231.3,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9025,
+      "speech_duty_cycle_pct": 90.25,
+      "passed": true
+    },
+    "chk07_at_minus45db": {
+      "noise_floor_db": -45,
+      "duration_sec": 45.0,
+      "max_internal_silence_ms": 227.8,
+      "max_overall_silence_ms": 227.8,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9077,
+      "speech_duty_cycle_pct": 90.77,
+      "passed": true
+    },
+    "sleep_profile_audit": {
+      "enabled": false,
+      "passed": true
+    }
+  },
+  "official_qc_gate": {
+    "mp4_path": "/home/antigravity/awkandari-source/ABR_Anti_Brain_Rot/SH-03/masters/SH03_E01_KanawaTsugi_45s_Master_1080x1920_30p.mp4",
+    "file_size_bytes": 18824315,
+    "duration_sec": 45.0,
+    "duration_bounds_sec": [
+      44.5,
+      45.5
+    ],
+    "video_stream": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "r_frame_rate": "30/1",
+      "bit_rate_bps": 2956804
+    },
+    "audio_stream": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bit_rate_bps": 381082,
+      "bit_rate_kbps": 381.1
+    },
+    "container_atoms": {
+      "moov_offset": 32,
+      "mdat_offset": 47678,
+      "faststart_verified": true,
+      "top_level_atoms": {
+        "ftyp": 0,
+        "moov": 32,
+        "free": 47670,
+        "mdat": 47678
+      }
+    },
+    "master_loudness": {
+      "integrated_lufs": -14.0,
+      "lra_lu": 0.9,
+      "true_peak_dbfs": -2.8,
+      "mean_volume_db": -16.5,
+      "max_volume_db": -2.8
+    },
+    "gates": {
+      "video_h264_high_bt709_progressive": true,
+      "audio_48khz_stereo_aac_lc_384k": true,
+      "container_moov_faststart": true,
+      "duration_in_bounds": true,
+      "integrated_loudness_minus14_lufs": true,
+      "voice_to_foley_separation_gte_30db": true,
+      "zero_music_spectral_audit": true,
+      "dead_air_and_vocal_duty_chk07": true,
+      "true_peak_strictly_below_ceiling": true
+    },
+    "stems_audit": {
+      "voice_stem": {
+        "integrated_lufs": -14.0,
+        "lra_lu": 0.9,
+        "true_peak_dbfs": -2.8,
+        "mean_volume_db": -16.5,
+        "max_volume_db": -2.9,
+        "active_speech_mean_volume_db": -16.5
+      },
+      "foley_stem": {
+        "mean_volume_db": -68.0,
+        "max_volume_db": -45.4
+      },
+      "voice_lufs_minus_foley_mean_db": 54.0,
+      "voice_active_mean_minus_foley_mean_db": 51.5,
+      "voice_mean_minus_foley_mean_db": 51.5,
+      "effective_separation_db": 51.5,
+      "dead_air_and_vocal_duty_chk07": {
+        "passed": true,
+        "max_silence_ceiling_sec": 0.35,
+        "min_vocal_duty_floor_pct": 85.0,
+        "max_narration_silence_sec": 0.228,
+        "leading_silence_sec": 0.0,
+        "vocal_entry_sec": 0.0,
+        "vocal_entry_ok": true,
+        "total_narration_silence_sec": 4.154,
+        "vocal_duty_cycle_pct": 90.77,
+        "exceeding_intervals_count": 0
+      },
+      "zero_music_spectral": {
+        "passed": true,
+        "music_detected": false,
+        "tonal_windows": 0,
+        "band_hits": {
+          "drone_55_220hz": 0,
+          "melodic_220_1333hz": 0,
+          "chime_1333_3500hz": 0
+        },
+        "max_periodicity_ratio": 0.2398,
+        "windows_inspected": 3
+      },
+      "master_pause_zero_music": {
+        "passed": true,
+        "pauses_checked": 0,
+        "note": "Continuous speech (no >=0.9s silence window)"
+      }
+    },
+    "all_passed": true
+  },
+  "word_count": 104,
+  "render_elapsed_sec": 9.1
+}

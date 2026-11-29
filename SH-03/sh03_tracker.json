@@ -1,0 +1,81 @@
+{
+  "batch_id": "SH-03",
+  "manifest_version": "ABR-AG-SOP-v2.1",
+  "updated_utc": "2026-11-29T11:54:41Z",
+  "assets": [
+    {
+      "asset_id": "SH03_E01_KanawaTsugi_45s",
+      "title": "How Japanese Woodworkers Lock Beams Without Nails or Glue #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2026-12-31T15:00:00Z",
+      "duration_sec": 45.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.8,
+      "voice_sep_db": 51.5,
+      "drive_folder_id": "1jwbOSV2A7L2s69B2mUN7i1jreD6_HCNG",
+      "drive_mp4_id": "12eqexn01fX9jbLdx4J9xoZiJ218vCj2F"
+    },
+    {
+      "asset_id": "SH03_E02_WatchEscapement_45s",
+      "title": "Inside the Tiny Brass Heart That Beats 5 Times a Second #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-01T15:00:00Z",
+      "duration_sec": 45.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.8,
+      "voice_sep_db": 51.1,
+      "drive_folder_id": "1vJFLoUss0fmnpTG8lLWVMGKo3iqcKMtS",
+      "drive_mp4_id": "1BcRC7cQOmNec3Wn_jAhQ5HZ21fIh-Erq"
+    },
+    {
+      "asset_id": "SH03_E03_GreenlandShark_50s",
+      "title": "The 400-Year-Old Arctic Shark That Swims at 1 MPH #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "duration_sec": 50.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.6,
+      "voice_sep_db": 50.9,
+      "drive_folder_id": "1B5jf2yGagO4v-exT2FukPpRBiQoZHGV4",
+      "drive_mp4_id": "1l5XPTtmkHmvSGy3M7ivhwo_Ad7vJk7Oz"
+    },
+    {
+      "asset_id": "SH03_E04_JumpCutEyes_45s",
+      "title": "What a 2-Second Video Cut Actually Does to Your Eyes #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-03T15:00:00Z",
+      "duration_sec": 45.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.8,
+      "voice_sep_db": 52.4,
+      "drive_folder_id": "1ok0LEU3YFpuiyrsnrvbwotLMgWwzqXZt",
+      "drive_mp4_id": "1G0yBirCuiQElfJ872sKtbX6Bgr3HJIUY"
+    },
+    {
+      "asset_id": "SH03_E05_QuietPausesMemory_45s",
+      "title": "Why 2 Minutes of Quiet Screen-Free Rest Locks In Memory #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-04T15:00:00Z",
+      "duration_sec": 45.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.8,
+      "voice_sep_db": 52.1,
+      "drive_folder_id": "1uuEG6R26udEGVpcoqZEz2lzISSLjzOtr",
+      "drive_mp4_id": "1W4cy-K0o2hNqyrq_2Q4E_MrNDeIlfdcm"
+    },
+    {
+      "asset_id": "SH03_E06_HedgehogWinterNest_50s",
+      "title": "How a Little Hedgehog Builds Its Cozy Winter Nest (Bedtime Story) #shorts",
+      "state": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-05T16:30:00Z",
+      "duration_sec": 50.0,
+      "lufs": -14.0,
+      "true_peak_dbtp": -2.8,
+      "voice_sep_db": 50.0,
+      "drive_folder_id": "1AmYHm3Z5S9yFN0GgIcBmvTVQ1wI5plG9",
+      "drive_mp4_id": "1et8CYWaHjqWB2wk35HwJc85gEb3tsIYc"
+    }
+  ],
+  "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+  "drive_batch_folder_url": "https://drive.google.com/drive/folders/16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn"
+}

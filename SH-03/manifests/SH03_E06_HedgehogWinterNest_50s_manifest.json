@@ -1,0 +1,143 @@
+{
+  "batch_id": "SH-03",
+  "asset_id": "SH03_E06_HedgehogWinterNest_50s",
+  "title": "How a Little Hedgehog Builds Its Cozy Winter Nest (Bedtime Story) #shorts",
+  "pillar": "childrens_bedtime_sub1900k",
+  "duration_target_sec": 50,
+  "publish_at_utc": "2027-01-05T16:30:00Z",
+  "funnel_target": "180m_Sleep_Sanctuary_Playlist",
+  "playlist_ids": [
+    "PLUt7V0-ta200",
+    "PLEyZbMU0SV08",
+    "PLO3jEEgHm_Iw"
+  ],
+  "word_count": 116,
+  "description": "Before the first frost arrives, a small woodland hedgehog spends the quiet evening gathering fallen oak leaves one by one.\n\nZero background music. Calm pacing. Continuous narration designed for deep focus and low-stimulation rest.\n\nFree Printable Parent Reset Kit & Calm Media Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/\n180-Minute Neuro-Acoustic Sleep Sanctuaries Playlist: https://www.youtube.com/playlist?list=PLO3jEEgHm_Iw\nPediatric Acoustic Safety Protocol: Keep bedroom speaker playback at or below 50 dBA measured at 2 meters.\nEvidence-Based Media & Sleep Shorts: https://www.youtube.com/playlist?list=PLUt7V0-ta200\n\nCatalog ID: SH03_E06_HedgehogWinterNest_50s | Batch: SH-03 | Standard: ABR-AG-SOP-v2.1 (Strict Zero-Music)",
+  "state": "QA_VERIFIED",
+  "gates": {
+    "CHK-01_container_video_audio": true,
+    "CHK-02_duration_and_pacing": true,
+    "CHK-03_loudness_tp_separation": true,
+    "CHK-04_strict_zero_music": true,
+    "CHK-05_sleep_profile_visual": true,
+    "CHK-06_metadata_funnel_hygiene": true,
+    "CHK-07_dead_air_and_duty": true,
+    "QC_GATE_official_all_passed": true
+  },
+  "metrics": {
+    "file_size_mb": 34.09,
+    "resolution": "1080x1920",
+    "fps": "30/1",
+    "codec": "h264",
+    "profile": "High",
+    "level": 42,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "faststart": true,
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "audio_bitrate_kbps": 380.8,
+    "duration_sec": 50.0,
+    "shot_count": 4,
+    "min_shot_duration_sec": 12.0,
+    "master_integrated_lufs": -14.0,
+    "master_true_peak_dbtp": -2.8,
+    "voice_integrated_lufs": -14.0,
+    "foley_ducked_mean_db": -66.5,
+    "sfx_bed_lufs": -40.0,
+    "sfx_bed_relative_db": -26.0,
+    "voice_over_foley_separation_db": 50.0,
+    "music_detected": false,
+    "chk07_at_minus42db": {
+      "noise_floor_db": -42,
+      "duration_sec": 50.0,
+      "max_internal_silence_ms": 242.4,
+      "max_overall_silence_ms": 242.4,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9097,
+      "speech_duty_cycle_pct": 90.97,
+      "passed": true
+    },
+    "chk07_at_minus45db": {
+      "noise_floor_db": -45,
+      "duration_sec": 50.0,
+      "max_internal_silence_ms": 241.0,
+      "max_overall_silence_ms": 241.0,
+      "leading_silence_ms": 0.0,
+      "speech_duty_cycle": 0.9165,
+      "speech_duty_cycle_pct": 91.65,
+      "passed": true
+    },
+    "sleep_profile_audit": {
+      "enabled": true,
+      "color_temp_max_k_limit": 1850.0,
+      "mean_cct_kelvin": 1684.3,
+      "max_cct_kelvin": 1785.0,
+      "max_blue_channel": 1.68,
+      "luma_at_decay_start": 35.2,
+      "final_luma_yavg": 21.69,
+      "target_final_luma_yavg_max": 28.0,
+      "decay_monotonic": true,
+      "samples": [
+        {
+          "t_sec": 2.0,
+          "mean_r": 71.19,
+          "mean_g": 26.11,
+          "mean_b": 1.18,
+          "yavg": 33.89,
+          "cct_kelvin": 1655.0
+        },
+        {
+          "t_sec": 15.0,
+          "mean_r": 71.36,
+          "mean_g": 26.11,
+          "mean_b": 1.68,
+          "yavg": 33.97,
+          "cct_kelvin": 1650.0
+        },
+        {
+          "t_sec": 28.0,
+          "mean_r": 72.73,
+          "mean_g": 26.79,
+          "mean_b": 1.5,
+          "yavg": 34.73,
+          "cct_kelvin": 1650.0
+        },
+        {
+          "t_sec": 38.0,
+          "mean_r": 73.69,
+          "mean_g": 27.16,
+          "mean_b": 1.54,
+          "yavg": 35.2,
+          "cct_kelvin": 1650.0
+        },
+        {
+          "t_sec": 42.0,
+          "mean_r": 63.67,
+          "mean_g": 23.2,
+          "mean_b": 1.47,
+          "yavg": 30.24,
+          "cct_kelvin": 1675.0
+        },
+        {
+          "t_sec": 46.0,
+          "mean_r": 54.05,
+          "mean_g": 19.58,
+          "mean_b": 1.2,
+          "yavg": 25.58,
+          "cct_kelvin": 1725.0
+        },
+        {
+          "t_sec": 49.5,
+          "mean_r": 45.97,
+          "mean_g": 16.56,
+          "mean_b": 1.06,
+          "yavg": 21.69,
+          "cct_kelvin": 1785.0
+        }
+      ],
+      "passed": true
+    }
+  }
+}
