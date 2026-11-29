@@ -33,13 +33,12 @@
         "publicStatsViewable": true
       },
       "post_publish_sweeper": {
-        "playlist_ids": [
-          "PLUt7V0-ta200",
-          "PLeHDZfHy-UxM"
-        ],
+        "playlist_ids": [],
         "funnel_target": null,
-        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
-      }
+        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/",
+        "standalone": true
+      },
+      "standalone": true
     },
     {
       "asset_id": "SH03_E02_WatchEscapement_45s",
@@ -69,13 +68,12 @@
         "publicStatsViewable": true
       },
       "post_publish_sweeper": {
-        "playlist_ids": [
-          "PLUt7V0-ta200",
-          "PLeHDZfHy-UxM"
-        ],
+        "playlist_ids": [],
         "funnel_target": null,
-        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
-      }
+        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/",
+        "standalone": true
+      },
+      "standalone": true
     },
     {
       "asset_id": "SH03_E03_GreenlandShark_50s",
@@ -106,11 +104,11 @@
       },
       "post_publish_sweeper": {
         "playlist_ids": [
-          "PLUt7V0-ta200",
           "PLdWSOapYjkZc"
         ],
         "funnel_target": "Earths_Slowest_Clocks_Playlist",
-        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
+        "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/",
+        "standalone": false
       }
     },
     {

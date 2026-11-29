@@ -54,10 +54,7 @@
       "duration_target_sec": 45,
       "publish_at_utc": "2026-12-31T15:00:00Z",
       "funnel_target": null,
-      "playlist_ids": [
-        "PLUt7V0-ta200",
-        "PLeHDZfHy-UxM"
-      ],
+      "playlist_ids": [],
       "sleep_profile": {
         "enabled": false
       },
@@ -174,7 +171,8 @@
           "asset_manifest_json": "1o8vCM4DfKbICsq5QJ6QLn9Hxyl4kYWr_",
           "script_txt": "1x3mllDzeUlxbruv_nQ_HnuZqmW-W4rnW"
         }
-      }
+      },
+      "standalone": true
     },
     {
       "asset_id": "SH03_E02_WatchEscapement_45s",
@@ -184,10 +182,7 @@
       "duration_target_sec": 45,
       "publish_at_utc": "2027-01-01T15:00:00Z",
       "funnel_target": null,
-      "playlist_ids": [
-        "PLUt7V0-ta200",
-        "PLeHDZfHy-UxM"
-      ],
+      "playlist_ids": [],
       "sleep_profile": {
         "enabled": false
       },
@@ -303,7 +298,8 @@
           "asset_manifest_json": "1EwiOfNV8lE8yKjdvKdyNla6JkENqNIKS",
           "script_txt": "1gtKHWbrx-YjgwVwSwnUDDV1CgDp7tAdF"
         }
-      }
+      },
+      "standalone": true
     },
     {
       "asset_id": "SH03_E03_GreenlandShark_50s",
@@ -315,7 +311,6 @@
       "funnel_target": "Earths_Slowest_Clocks_Playlist",
       "funnel_playlist_id": "PLdWSOapYjkZc",
       "playlist_ids": [
-        "PLUt7V0-ta200",
         "PLdWSOapYjkZc"
       ],
       "sleep_profile": {
