@@ -15,7 +15,7 @@
     "color_space": "bt709",
     "movflags": "+faststart",
     "audio_codec": "aac",
-    "audio_bitrate": "192k",
+    "audio_bitrate": "384k",
     "sample_rate": 48000
   },
   "audio_qc_thresholds": {
@@ -44,7 +44,24 @@
       "source_url": "https://whc.unesco.org/en/list/1506/",
       "comp_chapter_start": "00:00:00",
       "master_file": "MS11_E01/MS11_E01_15m_Master.mp4",
-      "status": "PENDING_STUDIO_RENDER"
+      "status": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-25T16:30:00Z",
+      "file_size_bytes": 398801970,
+      "sha256": "2187fac94d57d24991083a331395c862ccc3009f300476a7ce24b1866054df07",
+      "qa_telemetry": {
+        "duration_sec": 901.083,
+        "h264_profile": "High",
+        "color_space": "bt709",
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -5.1,
+        "voice_separation_db": 53.6,
+        "max_silence_sec": 0.761,
+        "vocal_duty_cycle_pct": 86.48,
+        "music_detected": false,
+        "verify_asset_gate_passed": true,
+        "qc_gate_passed": true
+      },
+      "google_drive_file_id": "12k90UYYhCiric5adwB40nWxQIdSwlaCo"
     },
     {
       "asset_id": "MS11_E02",
@@ -62,7 +79,24 @@
       "source_url": "https://whc.unesco.org/en/list/1544/",
       "comp_chapter_start": "00:15:01",
       "master_file": "MS11_E02/MS11_E02_15m_Master.mp4",
-      "status": "PENDING_STUDIO_RENDER"
+      "status": "QA_VERIFIED",
+      "publish_at_utc": "2027-01-30T16:30:00Z",
+      "file_size_bytes": 405445152,
+      "sha256": "58b0dd96c7c22f56df322a60f0a96f4e0ff57eadd37cbfea081a794fd699a6b1",
+      "qa_telemetry": {
+        "duration_sec": 901.083,
+        "h264_profile": "High",
+        "color_space": "bt709",
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -5.1,
+        "voice_separation_db": 53.0,
+        "max_silence_sec": 0.757,
+        "vocal_duty_cycle_pct": 86.54,
+        "music_detected": false,
+        "verify_asset_gate_passed": true,
+        "qc_gate_passed": true
+      },
+      "google_drive_file_id": "1sGWnPWIU9Aqhy-NBq3Vo611jjtXW8W0M"
     },
     {
       "asset_id": "MS11_E03",
@@ -80,7 +114,24 @@
       "source_url": "https://ich.unesco.org/en/RL/art-of-dry-stone-walling-knowledge-and-techniques-01393",
       "comp_chapter_start": "00:30:02",
       "master_file": "MS11_E03/MS11_E03_15m_Master.mp4",
-      "status": "PENDING_STUDIO_RENDER"
+      "status": "QA_VERIFIED",
+      "publish_at_utc": "2027-02-01T16:30:00Z",
+      "file_size_bytes": 388810947,
+      "sha256": "df8aece60b9c8e5963be10af60a4438159f1060aca046b7be0f7a82ebf7a86e3",
+      "qa_telemetry": {
+        "duration_sec": 901.083,
+        "h264_profile": "High",
+        "color_space": "bt709",
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -5.0,
+        "voice_separation_db": 53.0,
+        "max_silence_sec": 0.755,
+        "vocal_duty_cycle_pct": 86.5,
+        "music_detected": false,
+        "verify_asset_gate_passed": true,
+        "qc_gate_passed": true
+      },
+      "google_drive_file_id": "1Ikt2Igz6MZQJR19GXgZUOq9JkO_asQbW"
     },
     {
       "asset_id": "MS11_E04",
@@ -98,7 +149,24 @@
       "source_url": "https://whc.unesco.org/en/list/922/",
       "comp_chapter_start": "00:45:03",
       "master_file": "MS11_E04/MS11_E04_15m_Master.mp4",
-      "status": "PENDING_STUDIO_RENDER"
+      "status": "QA_VERIFIED",
+      "publish_at_utc": "2027-02-06T16:30:00Z",
+      "file_size_bytes": 455850056,
+      "sha256": "98dd5e1adf1ebe7a0cb1d42bf51217a88b39925d338af43004b8c79730315c68",
+      "qa_telemetry": {
+        "duration_sec": 901.083,
+        "h264_profile": "High",
+        "color_space": "bt709",
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -5.1,
+        "voice_separation_db": 53.1,
+        "max_silence_sec": 0.75,
+        "vocal_duty_cycle_pct": 86.75,
+        "music_detected": false,
+        "verify_asset_gate_passed": true,
+        "qc_gate_passed": true
+      },
+      "google_drive_file_id": "1Bd1bOtVLKjtfJ6WfmZFyyMKl0DSgMr08"
     },
     {
       "asset_id": "MS11_E05",
@@ -116,7 +184,24 @@
       "source_url": "https://whc.unesco.org/en/list/344/",
       "comp_chapter_start": "01:00:04",
       "master_file": "MS11_E05/MS11_E05_15m_Master.mp4",
-      "status": "PENDING_STUDIO_RENDER"
+      "status": "QA_VERIFIED",
+      "publish_at_utc": "2027-02-08T16:30:00Z",
+      "file_size_bytes": 440881005,
+      "sha256": "7c403ccacd5f75dd40d4ffc2ddfb89fcff535fecb6ba32e986b122f86503f0eb",
+      "qa_telemetry": {
+        "duration_sec": 901.083,
+        "h264_profile": "High",
+        "color_space": "bt709",
+        "integrated_lufs": -14.0,
+        "true_peak_dbfs": -5.1,
+        "voice_separation_db": 53.8,
+        "max_silence_sec": 0.778,
+        "vocal_duty_cycle_pct": 86.62,
+        "music_detected": false,
+        "verify_asset_gate_passed": true,
+        "qc_gate_passed": true
+      },
+      "google_drive_file_id": "1uQlUEc_P03jSQ1icPHejct-1QObAvgx2"
     }
   ],
   "compilation": {
@@ -125,13 +210,54 @@
     "assembly_mode": "concat_stream_copy",
     "target_duration_sec": 4505,
     "chapters": [
-      {"start": "00:00:00", "start_ms": 0, "end_ms": 901000, "title": "Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand"},
-      {"start": "00:15:01", "start_ms": 901000, "end_ms": 1802000, "title": "Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice"},
-      {"start": "00:30:02", "start_ms": 1802000, "end_ms": 2703000, "title": "Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry"},
-      {"start": "00:45:03", "start_ms": 2703000, "end_ms": 3604000, "title": "Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table"},
-      {"start": "01:00:04", "start_ms": 3604000, "end_ms": 4505000, "title": "Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop"}
+      {
+        "start": "00:00:00",
+        "start_ms": 0,
+        "end_ms": 901000,
+        "title": "Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand"
+      },
+      {
+        "start": "00:15:01",
+        "start_ms": 901000,
+        "end_ms": 1802000,
+        "title": "Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice"
+      },
+      {
+        "start": "00:30:02",
+        "start_ms": 1802000,
+        "end_ms": 2703000,
+        "title": "Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry"
+      },
+      {
+        "start": "00:45:03",
+        "start_ms": 2703000,
+        "end_ms": 3604000,
+        "title": "Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table"
+      },
+      {
+        "start": "01:00:04",
+        "start_ms": 3604000,
+        "end_ms": 4505000,
+        "title": "Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop"
+      }
     ],
     "master_file": "MS11_COMP_75m_FullSeries.mp4",
-    "status": "PENDING_STUDIO_RENDER"
+    "status": "QA_VERIFIED",
+    "publish_at_utc": "2027-02-13T16:30:00Z",
+    "file_size_bytes": 2089884323,
+    "sha256": "d65816916ffd64e81c11f6ef6258ee272e8ca1e15490331caeb0b4c0bd3118fd",
+    "qa_telemetry": {
+      "duration_sec": 4505.438,
+      "h264_profile": "High",
+      "color_space": "bt709",
+      "integrated_lufs": -14.0,
+      "true_peak_dbfs": -5.0,
+      "voice_separation_db": 53.3,
+      "max_silence_sec": 0.81,
+      "vocal_duty_cycle_pct": 86.57,
+      "music_detected": false,
+      "qc_gate_passed": true
+    },
+    "google_drive_file_id": "1nkn2zyPpcE4iOXUT0N1de45CDhEDt6Iq"
   }
 }

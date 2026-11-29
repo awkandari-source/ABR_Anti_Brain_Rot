@@ -1,0 +1,53 @@
+{
+  "asset_id": "MS11_E03",
+  "all_passed": true,
+  "checks": {
+    "CHK-01": {
+      "pass": true,
+      "stream": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1"
+      },
+      "fps": 24.0
+    },
+    "CHK-02": {
+      "pass": true,
+      "duration_sec": 901.08
+    },
+    "CHK-03": {
+      "pass": true,
+      "voice": {
+        "integrated_lufs": -14.6,
+        "lra_lu": 1.8,
+        "true_peak_dbtp": -2.8
+      },
+      "foley": {
+        "integrated_lufs": -26.1,
+        "lra_lu": 3.2,
+        "true_peak_dbtp": -10.2
+      },
+      "master": {
+        "integrated_lufs": -14.0,
+        "lra_lu": 1.8,
+        "true_peak_dbtp": -5.0
+      }
+    },
+    "CHK-04": {
+      "pass": true,
+      "music_detected": false,
+      "max_tonal_concentration": 0.00466
+    },
+    "CHK-05": {
+      "pass": true,
+      "min_scene_hold_sec": 15.0,
+      "detected_cuts_gt_035": 0
+    },
+    "CHK-06": {
+      "pass": true,
+      "quota_remaining": 9200
+    }
+  }
+}

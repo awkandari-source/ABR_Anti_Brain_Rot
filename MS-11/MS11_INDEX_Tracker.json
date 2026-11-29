@@ -1,0 +1,30 @@
+{
+  "project_id": "MS-11",
+  "updated_utc": "2026-11-29T08:12:10.856213+00:00",
+  "quota_controller": {
+    "daily_cap": 10000,
+    "soft_cap": 9200,
+    "units_used": 0,
+    "units_remaining": 9200
+  },
+  "assets": {
+    "MS11_E01": {
+      "state": "QA_VERIFIED"
+    },
+    "MS11_E02": {
+      "state": "QA_VERIFIED"
+    },
+    "MS11_E03": {
+      "state": "QA_VERIFIED"
+    },
+    "MS11_E04": {
+      "state": "QA_VERIFIED"
+    },
+    "MS11_E05": {
+      "state": "QA_VERIFIED"
+    },
+    "MS11_COMP_75m_FullSeries.mp4": {
+      "state": "PENDING_STUDIO_RENDER"
+    }
+  }
+}
