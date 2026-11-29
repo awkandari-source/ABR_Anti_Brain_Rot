@@ -1,43 +1,60 @@
 {
   "batch_id": "SH-03",
   "manifest_version": "ABR-AG-SOP-v2.1",
-  "updated_utc": "2026-11-29T11:54:41Z",
+  "updated_utc": "2026-11-29T12:42:59Z",
   "assets": [
     {
       "asset_id": "SH03_E01_KanawaTsugi_45s",
       "title": "How Japanese Woodworkers Lock Beams Without Nails or Glue #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2026-12-31T15:00:00Z",
       "duration_sec": 45.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.8,
       "voice_sep_db": 51.5,
       "drive_folder_id": "1jwbOSV2A7L2s69B2mUN7i1jreD6_HCNG",
-      "drive_mp4_id": "12eqexn01fX9jbLdx4J9xoZiJ218vCj2F"
+      "drive_mp4_id": "12eqexn01fX9jbLdx4J9xoZiJ218vCj2F",
+      "youtube_video_id": "NZkINSRgorE",
+      "youtube_url": "https://youtu.be/NZkINSRgorE",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": []
     },
     {
       "asset_id": "SH03_E02_WatchEscapement_45s",
       "title": "Inside the Tiny Brass Heart That Beats 5 Times a Second #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2027-01-01T15:00:00Z",
       "duration_sec": 45.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.8,
       "voice_sep_db": 51.1,
       "drive_folder_id": "1vJFLoUss0fmnpTG8lLWVMGKo3iqcKMtS",
-      "drive_mp4_id": "1BcRC7cQOmNec3Wn_jAhQ5HZ21fIh-Erq"
+      "drive_mp4_id": "1BcRC7cQOmNec3Wn_jAhQ5HZ21fIh-Erq",
+      "youtube_video_id": "Bj4qPPE_CQI",
+      "youtube_url": "https://youtu.be/Bj4qPPE_CQI",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": []
     },
     {
       "asset_id": "SH03_E03_GreenlandShark_50s",
       "title": "The 400-Year-Old Arctic Shark That Swims at 1 MPH #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2027-01-02T15:00:00Z",
       "duration_sec": 50.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.6,
       "voice_sep_db": 50.9,
       "drive_folder_id": "1B5jf2yGagO4v-exT2FukPpRBiQoZHGV4",
-      "drive_mp4_id": "1l5XPTtmkHmvSGy3M7ivhwo_Ad7vJk7Oz"
+      "drive_mp4_id": "1l5XPTtmkHmvSGy3M7ivhwo_Ad7vJk7Oz",
+      "youtube_video_id": "Gli1Fcl1oxU",
+      "youtube_url": "https://youtu.be/Gli1Fcl1oxU",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLdWSOapYjkZc",
+          "playlist_item_id": "UExkV1NPYXBZamtaYy4xMkVGQjNCMUM1N0RFNEUx"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E04_JumpCutEyes_45s",

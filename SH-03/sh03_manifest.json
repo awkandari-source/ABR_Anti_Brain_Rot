@@ -96,7 +96,7 @@
         "quiet_woodshop_room_tone.wav"
       ],
       "narration_hook": "Two pieces of cedar, carved with hand chisels, lock together tightly enough to hold up a temple roof for centuries.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 104,
       "qa_metrics": {
         "file_size_mb": 17.95,
@@ -172,7 +172,11 @@
           "script_txt": "1x3mllDzeUlxbruv_nQ_HnuZqmW-W4rnW"
         }
       },
-      "standalone": true
+      "standalone": true,
+      "youtube_video_id": "NZkINSRgorE",
+      "youtube_url": "https://youtu.be/NZkINSRgorE",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": []
     },
     {
       "asset_id": "SH03_E02_WatchEscapement_45s",
@@ -223,7 +227,7 @@
         "delicate_brass_gear_mesh_foley.wav"
       ],
       "narration_hook": "Every second you read on a mechanical watch is sliced into five tiny fractions by a spring thinner than a human hair.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 105,
       "qa_metrics": {
         "file_size_mb": 19.83,
@@ -299,7 +303,11 @@
           "script_txt": "1gtKHWbrx-YjgwVwSwnUDDV1CgDp7tAdF"
         }
       },
-      "standalone": true
+      "standalone": true,
+      "youtube_video_id": "Bj4qPPE_CQI",
+      "youtube_url": "https://youtu.be/Bj4qPPE_CQI",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": []
     },
     {
       "asset_id": "SH03_E03_GreenlandShark_50s",
@@ -353,7 +361,7 @@
         "muffled_underwater_hydrophone_ambience.wav"
       ],
       "narration_hook": "Moving at less than one mile per hour in near-freezing water, this shark takes a century and a half just to reach adulthood.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 116,
       "qa_metrics": {
         "file_size_mb": 20.19,
@@ -428,7 +436,16 @@
           "asset_manifest_json": "1GyTt3kVwuzLKYR1PxrzMphBazlOe4LLY",
           "script_txt": "1bzJnyTLF7ef_zjxiJ7zPSz-yDSuX6UqP"
         }
-      }
+      },
+      "youtube_video_id": "Gli1Fcl1oxU",
+      "youtube_url": "https://youtu.be/Gli1Fcl1oxU",
+      "uploaded_utc": "2026-11-29T12:42:59Z",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLdWSOapYjkZc",
+          "playlist_item_id": "UExkV1NPYXBZamtaYy4xMkVGQjNCMUM1N0RFNEUx"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E04_JumpCutEyes_45s",
@@ -880,5 +897,6 @@
     }
   ],
   "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
-  "drive_batch_folder_url": "https://drive.google.com/drive/folders/16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn"
+  "drive_batch_folder_url": "https://drive.google.com/drive/folders/16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
+  "updated_utc": "2026-11-29T12:42:59Z"
 }
