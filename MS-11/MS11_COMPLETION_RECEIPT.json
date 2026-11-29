@@ -1,7 +1,7 @@
 {
   "project_id": "MS-11",
   "series_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
-  "completed_utc": "2026-11-29T08:20:27.040064+00:00",
+  "completed_utc": "2026-11-29T11:16:31.443464+00:00",
   "all_6_qa_verified": true,
   "google_drive_folder_id": "1BYztSxcfE2G_MfvtkME-UiHLLSICsq-Z",
   "google_drive_archive": {
@@ -12,7 +12,8 @@
       "MS11_E04": "1Bd1bOtVLKjtfJ6WfmZFyyMKl0DSgMr08",
       "MS11_E05": "1uQlUEc_P03jSQ1icPHejct-1QObAvgx2",
       "MS11_COMP_75m_FullSeries.mp4": "1nkn2zyPpcE4iOXUT0N1de45CDhEDt6Iq",
-      "ms11_manifest.json": "17L69B8kzWFkNbW0xn4qtFmYWJS12ToLg"
+      "ms11_manifest.json": "17L69B8kzWFkNbW0xn4qtFmYWJS12ToLg",
+      "MS11_COMPLETION_RECEIPT.json": "1cMgezyXcC6lJ5jtvNs74VBwWIJIiXbC4"
     },
     "gate_audit_reports_folder_id": "1kNap1e1ej_NkYTCQj3JzFZ5aIE-xhSy0",
     "audits": {
@@ -29,6 +30,89 @@
       "MS11_E05_verify_asset_gate_audit.json": "1__BmuVJtrxDQjevrQONuRSO36Qud-QnB"
     }
   },
-  "youtube_status": "PENDING_YOUTUBE_OAUTH_CREDENTIALS",
-  "youtube_playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water"
+  "youtube_status": "ALL_6_UPLOADED_SCHEDULED_AND_PLAYLIST_BOUND",
+  "youtube_playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
+  "youtube_playlist_id": "PLdiZyhVof87g",
+  "youtube_upload": {
+    "channel_id": "UCf2NyjoPIzR9j7Vt3C6Sqcw",
+    "channel_handle": "@abr-antibrainrot",
+    "playlist_id": "PLdiZyhVof87g",
+    "playlist_url": "https://www.youtube.com/playlist?list=PLdiZyhVof87g",
+    "videos": [
+      {
+        "asset_id": "MS11_E01",
+        "youtube_video_id": "A_Iz_u4ODKs",
+        "youtube_url": "https://youtu.be/A_Iz_u4ODKs",
+        "publish_at_utc": "2027-01-25T16:30:00Z"
+      },
+      {
+        "asset_id": "MS11_E02",
+        "youtube_video_id": "Q7Tw3Y9tNfg",
+        "youtube_url": "https://youtu.be/Q7Tw3Y9tNfg",
+        "publish_at_utc": "2027-01-30T16:30:00Z"
+      },
+      {
+        "asset_id": "MS11_E03",
+        "youtube_video_id": "_QU9JRotypo",
+        "youtube_url": "https://youtu.be/_QU9JRotypo",
+        "publish_at_utc": "2027-02-01T16:30:00Z"
+      },
+      {
+        "asset_id": "MS11_E04",
+        "youtube_video_id": "YXCgqy2RuS8",
+        "youtube_url": "https://youtu.be/YXCgqy2RuS8",
+        "publish_at_utc": "2027-02-06T16:30:00Z"
+      },
+      {
+        "asset_id": "MS11_E05",
+        "youtube_video_id": "HCuCAEs3k1g",
+        "youtube_url": "https://youtu.be/HCuCAEs3k1g",
+        "publish_at_utc": "2027-02-08T16:30:00Z"
+      },
+      {
+        "asset_id": "MS11_COMP_75m_FullSeries.mp4",
+        "youtube_video_id": "TjzAJBaSQDs",
+        "youtube_url": "https://youtu.be/TjzAJBaSQDs",
+        "publish_at_utc": "2027-02-13T16:30:00Z"
+      }
+    ],
+    "playlist_bindings": [
+      {
+        "position": 0,
+        "asset_id": "MS11_E01",
+        "video_id": "A_Iz_u4ODKs",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy41NkI0NEY2RDEwNTU3Q0M2"
+      },
+      {
+        "position": 1,
+        "asset_id": "MS11_E02",
+        "video_id": "Q7Tw3Y9tNfg",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy4yODlGNEE0NkRGMEEzMEQy"
+      },
+      {
+        "position": 2,
+        "asset_id": "MS11_E03",
+        "video_id": "_QU9JRotypo",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy4wMTcyMDhGQUE4NTIzM0Y5"
+      },
+      {
+        "position": 3,
+        "asset_id": "MS11_E04",
+        "video_id": "YXCgqy2RuS8",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy41MjE1MkI0OTQ2QzJGNzNG"
+      },
+      {
+        "position": 4,
+        "asset_id": "MS11_E05",
+        "video_id": "HCuCAEs3k1g",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy4wOTA3OTZBNzVEMTUzOTMy"
+      },
+      {
+        "position": 5,
+        "asset_id": "MS11_COMP_75m_FullSeries.mp4",
+        "video_id": "TjzAJBaSQDs",
+        "playlist_item_id": "UExkaVp5aFZvZjg3Zy4xMkVGQjNCMUM1N0RFNEUx"
+      }
+    ]
+  }
 }

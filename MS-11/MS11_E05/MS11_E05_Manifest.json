@@ -3,9 +3,9 @@
   "format_type": "LONG_FORM_16X9_15M",
   "series_id": "MS-11",
   "episode_index": 5,
-  "title": "Silent Machines Ep. 5: Roman Aqueducts \u2014 Fifty Miles of Water at a Millimeter Drop | 15-Min Finale",
+  "title": "Silent Machines Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop | 15-Min Finale",
   "state": "QA_VERIFIED",
-  "source_citation": "UNESCO World Heritage Centre \u2014 Pont du Gard (Roman Aqueduct) (Ref. 344)",
+  "source_citation": "UNESCO World Heritage Centre — Pont du Gard (Roman Aqueduct) (Ref. 344)",
   "source_url": "https://whc.unesco.org/en/list/344/",
   "stream_metrics": {
     "width": 1920,
@@ -24,7 +24,9 @@
     "channel_handle": "@ABR-AntiBrainRot",
     "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
     "publish_at_utc": "2027-02-08T16:30:00Z",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "youtube_video_id": "HCuCAEs3k1g",
+    "youtube_url": "https://youtu.be/HCuCAEs3k1g"
   },
   "sop03_verification": {
     "CHK-01": {

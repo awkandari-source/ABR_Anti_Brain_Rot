@@ -3,9 +3,9 @@
   "format_type": "LONG_FORM_16X9_15M",
   "series_id": "MS-11",
   "episode_index": 4,
-  "title": "Silent Machines Ep. 4: Stepwells of Gujarat \u2014 Architecture Carved Into the Water Table | 15-Min Documentary",
+  "title": "Silent Machines Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table | 15-Min Documentary",
   "state": "QA_VERIFIED",
-  "source_citation": "UNESCO World Heritage Centre \u2014 Rani-ki-Vav (The Queen's Stepwell) at Patan, Gujarat (Ref. 922)",
+  "source_citation": "UNESCO World Heritage Centre — Rani-ki-Vav (The Queen's Stepwell) at Patan, Gujarat (Ref. 922)",
   "source_url": "https://whc.unesco.org/en/list/922/",
   "stream_metrics": {
     "width": 1920,
@@ -24,7 +24,9 @@
     "channel_handle": "@ABR-AntiBrainRot",
     "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
     "publish_at_utc": "2027-02-06T16:30:00Z",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "youtube_video_id": "YXCgqy2RuS8",
+    "youtube_url": "https://youtu.be/YXCgqy2RuS8"
   },
   "sop03_verification": {
     "CHK-01": {

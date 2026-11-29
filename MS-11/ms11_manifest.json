@@ -61,7 +61,10 @@
         "verify_asset_gate_passed": true,
         "qc_gate_passed": true
       },
-      "google_drive_file_id": "12k90UYYhCiric5adwB40nWxQIdSwlaCo"
+      "google_drive_file_id": "12k90UYYhCiric5adwB40nWxQIdSwlaCo",
+      "youtube_video_id": "A_Iz_u4ODKs",
+      "youtube_url": "https://youtu.be/A_Iz_u4ODKs",
+      "youtube_title": "Silent Machines Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand | Calm Documentary"
     },
     {
       "asset_id": "MS11_E02",
@@ -96,7 +99,10 @@
         "verify_asset_gate_passed": true,
         "qc_gate_passed": true
       },
-      "google_drive_file_id": "1sGWnPWIU9Aqhy-NBq3Vo611jjtXW8W0M"
+      "google_drive_file_id": "1sGWnPWIU9Aqhy-NBq3Vo611jjtXW8W0M",
+      "youtube_video_id": "Q7Tw3Y9tNfg",
+      "youtube_url": "https://youtu.be/Q7Tw3Y9tNfg",
+      "youtube_title": "Silent Machines Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice | Calm Documentary"
     },
     {
       "asset_id": "MS11_E03",
@@ -131,7 +137,10 @@
         "verify_asset_gate_passed": true,
         "qc_gate_passed": true
       },
-      "google_drive_file_id": "1Ikt2Igz6MZQJR19GXgZUOq9JkO_asQbW"
+      "google_drive_file_id": "1Ikt2Igz6MZQJR19GXgZUOq9JkO_asQbW",
+      "youtube_video_id": "_QU9JRotypo",
+      "youtube_url": "https://youtu.be/_QU9JRotypo",
+      "youtube_title": "Silent Machines Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry | Calm Documentary"
     },
     {
       "asset_id": "MS11_E04",
@@ -166,7 +175,10 @@
         "verify_asset_gate_passed": true,
         "qc_gate_passed": true
       },
-      "google_drive_file_id": "1Bd1bOtVLKjtfJ6WfmZFyyMKl0DSgMr08"
+      "google_drive_file_id": "1Bd1bOtVLKjtfJ6WfmZFyyMKl0DSgMr08",
+      "youtube_video_id": "YXCgqy2RuS8",
+      "youtube_url": "https://youtu.be/YXCgqy2RuS8",
+      "youtube_title": "Silent Machines Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table"
     },
     {
       "asset_id": "MS11_E05",
@@ -201,7 +213,10 @@
         "verify_asset_gate_passed": true,
         "qc_gate_passed": true
       },
-      "google_drive_file_id": "1uQlUEc_P03jSQ1icPHejct-1QObAvgx2"
+      "google_drive_file_id": "1uQlUEc_P03jSQ1icPHejct-1QObAvgx2",
+      "youtube_video_id": "HCuCAEs3k1g",
+      "youtube_url": "https://youtu.be/HCuCAEs3k1g",
+      "youtube_title": "Silent Machines Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop | 15-Min Finale"
     }
   ],
   "compilation": {
@@ -258,6 +273,18 @@
       "music_detected": false,
       "qc_gate_passed": true
     },
-    "google_drive_file_id": "1nkn2zyPpcE4iOXUT0N1de45CDhEDt6Iq"
+    "google_drive_file_id": "1nkn2zyPpcE4iOXUT0N1de45CDhEDt6Iq",
+    "youtube_video_id": "TjzAJBaSQDs",
+    "youtube_url": "https://youtu.be/TjzAJBaSQDs",
+    "youtube_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water | 75-Min Full Series"
+  },
+  "youtube_playlist_id": "PLdiZyhVof87g",
+  "youtube_playlist_bindings": {
+    "MS11_E01": "UExkaVp5aFZvZjg3Zy41NkI0NEY2RDEwNTU3Q0M2",
+    "MS11_E02": "UExkaVp5aFZvZjg3Zy4yODlGNEE0NkRGMEEzMEQy",
+    "MS11_E03": "UExkaVp5aFZvZjg3Zy4wMTcyMDhGQUE4NTIzM0Y5",
+    "MS11_E04": "UExkaVp5aFZvZjg3Zy41MjE1MkI0OTQ2QzJGNzNG",
+    "MS11_E05": "UExkaVp5aFZvZjg3Zy4wOTA3OTZBNzVEMTUzOTMy",
+    "MS11_COMP_75m_FullSeries.mp4": "UExkaVp5aFZvZjg3Zy4xMkVGQjNCMUM1N0RFNEUx"
   }
 }

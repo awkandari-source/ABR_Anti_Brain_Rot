@@ -3,9 +3,9 @@
   "format_type": "LONG_FORM_16X9_15M",
   "series_id": "MS-11",
   "episode_index": 1,
-  "title": "Silent Machines Ep. 1: Persian Qanats \u2014 The Underground Rivers Carved by Hand | 15-Min Calm Documentary",
+  "title": "Silent Machines Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand | 15-Min Calm Documentary",
   "state": "QA_VERIFIED",
-  "source_citation": "UNESCO World Heritage Centre \u2014 The Persian Qanat (Ref. 1506)",
+  "source_citation": "UNESCO World Heritage Centre — The Persian Qanat (Ref. 1506)",
   "source_url": "https://whc.unesco.org/en/list/1506/",
   "stream_metrics": {
     "width": 1920,
@@ -24,7 +24,9 @@
     "channel_handle": "@ABR-AntiBrainRot",
     "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
     "publish_at_utc": "2027-01-25T16:30:00Z",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "youtube_video_id": "A_Iz_u4ODKs",
+    "youtube_url": "https://youtu.be/A_Iz_u4ODKs"
   },
   "sop03_verification": {
     "CHK-01": {

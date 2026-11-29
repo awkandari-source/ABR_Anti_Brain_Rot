@@ -3,9 +3,9 @@
   "format_type": "LONG_FORM_16X9_15M",
   "series_id": "MS-11",
   "episode_index": 2,
-  "title": "Silent Machines Ep. 2: Badgirs & Yakhch\u0101l \u2014 Catching Desert Wind to Freeze Ice | 15-Min Calm Documentary",
+  "title": "Silent Machines Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice | 15-Min Calm Documentary",
   "state": "QA_VERIFIED",
-  "source_citation": "UNESCO World Heritage Centre \u2014 Historic City of Yazd (Ref. 1544)",
+  "source_citation": "UNESCO World Heritage Centre — Historic City of Yazd (Ref. 1544)",
   "source_url": "https://whc.unesco.org/en/list/1544/",
   "stream_metrics": {
     "width": 1920,
@@ -24,7 +24,9 @@
     "channel_handle": "@ABR-AntiBrainRot",
     "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
     "publish_at_utc": "2027-01-30T16:30:00Z",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "youtube_video_id": "Q7Tw3Y9tNfg",
+    "youtube_url": "https://youtu.be/Q7Tw3Y9tNfg"
   },
   "sop03_verification": {
     "CHK-01": {

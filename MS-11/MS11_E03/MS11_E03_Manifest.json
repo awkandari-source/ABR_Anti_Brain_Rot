@@ -3,9 +3,9 @@
   "format_type": "LONG_FORM_16X9_15M",
   "series_id": "MS-11",
   "episode_index": 3,
-  "title": "Silent Machines Ep. 3: Dry-Stone Walls \u2014 Gravity, Friction & Mortarless Geometry | 15-Min Calm Documentary",
+  "title": "Silent Machines Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry | 15-Min Calm Documentary",
   "state": "QA_VERIFIED",
-  "source_citation": "UNESCO Intangible Cultural Heritage \u2014 Art of Dry Stone Walling, Knowledge and Techniques (01393)",
+  "source_citation": "UNESCO Intangible Cultural Heritage — Art of Dry Stone Walling, Knowledge and Techniques (01393)",
   "source_url": "https://ich.unesco.org/en/RL/art-of-dry-stone-walling-knowledge-and-techniques-01393",
   "stream_metrics": {
     "width": 1920,
@@ -24,7 +24,9 @@
     "channel_handle": "@ABR-AntiBrainRot",
     "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
     "publish_at_utc": "2027-02-01T16:30:00Z",
-    "privacy_status": "private"
+    "privacy_status": "private",
+    "youtube_video_id": "_QU9JRotypo",
+    "youtube_url": "https://youtu.be/_QU9JRotypo"
   },
   "sop03_verification": {
     "CHK-01": {

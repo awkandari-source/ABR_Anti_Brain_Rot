@@ -273,10 +273,224 @@ def run_dry_run(manifest: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+YT_OAUTH_TOKEN_PATH = Path("/tmp/yt_oauth/token.json")
+YT_OAUTH_SCOPES = [
+    "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/youtube.upload",
+]
+YT_TAGS = [
+    "AntiBrainRot",
+    "SilentMachines",
+    "AncientEngineering",
+    "CalmDocumentary",
+    "ZeroMusic",
+    "LowStimulation",
+    "UNESCO",
+    "CalmHistory",
+]
+
+
+def safe_youtube_title(title: str) -> str:
+    """Enforce YouTube's strict 100-character title limit without ugly mid-word truncation."""
+    if len(title) <= 100:
+        return title
+    for suffix in (" | 15-Min Calm Documentary", " | 15-Min Documentary", " | Complete 75-Minute Documentary (Ep. 1–5)"):
+        if title.endswith(suffix):
+            base = title[: -len(suffix)]
+            short_suffix = " | 75-Min Full Series" if "75-Minute" in suffix else " | Calm Documentary"
+            candidate = base + short_suffix
+            if len(candidate) <= 100:
+                return candidate
+            return base[:100].rstrip(" —-|:")
+    return title[:100].rstrip(" —-|:")
+
+
+def get_youtube_client() -> Any:
+    from google.auth.transport.requests import Request  # type: ignore
+    from google.oauth2.credentials import Credentials  # type: ignore
+    from googleapiclient.discovery import build  # type: ignore
+
+    if not YT_OAUTH_TOKEN_PATH.exists():
+        raise FileNotFoundError(f"YouTube OAuth token not found at {YT_OAUTH_TOKEN_PATH}")
+    creds = Credentials.from_authorized_user_file(str(YT_OAUTH_TOKEN_PATH), YT_OAUTH_SCOPES)
+    if creds.expired and creds.refresh_token:
+        creds.refresh(Request())
+        YT_OAUTH_TOKEN_PATH.write_text(creds.to_json(), encoding="utf-8")
+    return build("youtube", "v3", credentials=creds)
+
+
+def upload_video_resumable(
+    yt: Any,
+    mp4_path: Path,
+    title: str,
+    description: str,
+    publish_at: str,
+) -> str:
+    from googleapiclient.http import MediaFileUpload  # type: ignore
+
+    yt_title = safe_youtube_title(title)
+    body = {
+        "snippet": {
+            "title": yt_title,
+            "description": description,
+            "tags": YT_TAGS,
+            "categoryId": "27",
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
+        },
+        "status": {
+            "privacyStatus": "private",
+            "publishAt": publish_at,
+            "selfDeclaredMadeForKids": False,
+            "embeddable": True,
+            "publicStatsViewable": True,
+        },
+    }
+    media = MediaFileUpload(str(mp4_path), mimetype="video/mp4", chunksize=16 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    last_pct = -1
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status is not None:
+            pct = int(status.progress() * 100)
+            if pct >= last_pct + 20:
+                print(f"    uploading {mp4_path.name}: {pct}%")
+                last_pct = pct
+    vid = resp["id"]
+    print(f"  [YOUTUBE UPLOADED] {mp4_path.name} -> https://youtu.be/{vid} (publishAt={publish_at}, title={len(yt_title)}c)")
+    return vid
+
+
+def ensure_youtube_playlist(yt: Any, manifest: dict[str, Any]) -> str:
+    existing_pl = manifest.get("youtube_playlist_id")
+    if existing_pl:
+        print(f"  [YOUTUBE PLAYLIST EXISTING] {existing_pl}")
+        return existing_pl
+    pl_title = manifest["playlist_title"]
+    pl_desc = (
+        "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water — "
+        "a 5-part calm, zero-music documentary series exploring UNESCO-recognized passive ancient engineering "
+        "(Persian Qanats, Yazd Badgirs & Yakhchal, Dry-Stone Walls, Stepwells of Gujarat, and the Roman Pont du Gard) "
+        f"plus the complete 75-minute compilation.\n\nParent Reset Kit: {PARENT_KIT_URL}"
+    )
+    resp = yt.playlists().insert(
+        part="snippet,status",
+        body={
+            "snippet": {
+                "title": pl_title,
+                "description": pl_desc,
+                "defaultLanguage": "en",
+            },
+            "status": {"privacyStatus": "public"},
+        },
+    ).execute()
+    pl_id = resp["id"]
+    manifest["youtube_playlist_id"] = pl_id
+    save_manifest(manifest)
+    print(f"  [YOUTUBE PLAYLIST CREATED] {pl_title} -> {pl_id}")
+    return pl_id
+
+
+def bind_playlist_items(yt: Any, playlist_id: str, manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    bound = manifest.setdefault("youtube_playlist_bindings", {})
+    items_ordered: list[tuple[str, str]] = [
+        (ep["asset_id"], ep["youtube_video_id"]) for ep in manifest["episodes"]
+    ]
+    items_ordered.append((manifest["compilation"]["asset_id"], manifest["compilation"]["youtube_video_id"]))
+    results: list[dict[str, Any]] = []
+    for pos, (aid, vid) in enumerate(items_ordered):
+        if aid in bound:
+            print(f"  [PLAYLIST ITEM EXISTING] pos={pos} {aid} ({vid})")
+            results.append({"position": pos, "asset_id": aid, "video_id": vid, "playlist_item_id": bound[aid]})
+            continue
+        resp = yt.playlistItems().insert(
+            part="snippet",
+            body={
+                "snippet": {
+                    "playlistId": playlist_id,
+                    "position": pos,
+                    "resourceId": {"kind": "youtube#video", "videoId": vid},
+                }
+            },
+        ).execute()
+        item_id = resp["id"]
+        bound[aid] = item_id
+        save_manifest(manifest)
+        print(f"  [PLAYLIST BOUND] pos={pos} {aid} -> {vid} (item={item_id})")
+        results.append({"position": pos, "asset_id": aid, "video_id": vid, "playlist_item_id": item_id})
+    return results
+
+
+def sync_to_youtube(manifest: dict[str, Any]) -> dict[str, Any]:
+    yt = get_youtube_client()
+    ch = yt.channels().list(part="snippet", mine=True).execute()
+    ch_item = ch["items"][0]
+    print(f"[MS-11 YouTube] Authenticated channel: {ch_item['snippet']['title']} ({ch_item['snippet'].get('customUrl')})")
+
+    uploaded: list[dict[str, Any]] = []
+    for ep in manifest["episodes"]:
+        aid = ep["asset_id"]
+        if ep.get("youtube_video_id"):
+            vid = ep["youtube_video_id"]
+            print(f"  [YOUTUBE EXISTING] {aid} -> https://youtu.be/{vid}")
+        else:
+            mp4 = SERIES_DIR / ep["master_file"]
+            desc = build_episode_description(ep, manifest["series_title"])
+            vid = upload_video_resumable(yt, mp4, ep["title"], desc, ep["publish_at_utc"])
+            ep["youtube_video_id"] = vid
+            ep["youtube_url"] = f"https://youtu.be/{vid}"
+            ep["youtube_title"] = safe_youtube_title(ep["title"])
+            save_manifest(manifest)
+            # Also update per-episode manifest
+            ep_mf_path = REPO_MS11_DIR / aid / f"{aid}_Manifest.json"
+            if ep_mf_path.exists():
+                ep_mf = json.loads(ep_mf_path.read_text(encoding="utf-8"))
+                ep_mf["youtube_routing"]["youtube_video_id"] = vid
+                ep_mf["youtube_routing"]["youtube_url"] = f"https://youtu.be/{vid}"
+                ep_mf_path.write_text(json.dumps(ep_mf, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        uploaded.append({
+            "asset_id": aid,
+            "youtube_video_id": vid,
+            "youtube_url": f"https://youtu.be/{vid}",
+            "publish_at_utc": ep["publish_at_utc"],
+        })
+
+    comp = manifest["compilation"]
+    if comp.get("youtube_video_id"):
+        comp_vid = comp["youtube_video_id"]
+        print(f"  [YOUTUBE EXISTING] {comp['asset_id']} -> https://youtu.be/{comp_vid}")
+    else:
+        comp_mp4 = SERIES_DIR / comp["master_file"]
+        comp_desc = build_compilation_description(manifest)
+        comp_vid = upload_video_resumable(yt, comp_mp4, comp["title"], comp_desc, comp["publish_at_utc"])
+        comp["youtube_video_id"] = comp_vid
+        comp["youtube_url"] = f"https://youtu.be/{comp_vid}"
+        comp["youtube_title"] = safe_youtube_title(comp["title"])
+        save_manifest(manifest)
+    uploaded.append({
+        "asset_id": comp["asset_id"],
+        "youtube_video_id": comp_vid,
+        "youtube_url": f"https://youtu.be/{comp_vid}",
+        "publish_at_utc": comp["publish_at_utc"],
+    })
+
+    playlist_id = ensure_youtube_playlist(yt, manifest)
+    bindings = bind_playlist_items(yt, playlist_id, manifest)
+    return {
+        "channel_id": ch_item["id"],
+        "channel_handle": ch_item["snippet"].get("customUrl"),
+        "playlist_id": playlist_id,
+        "playlist_url": f"https://www.youtube.com/playlist?list={playlist_id}",
+        "videos": uploaded,
+        "playlist_bindings": bindings,
+    }
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="MS-11 Silent Machines YouTube, Drive & GitHub Sync")
     ap.add_argument("--dry-run", action="store_true", help="Validate descriptions, byte budgets & QA readiness")
-    ap.add_argument("--execute", action="store_true", help="Execute Drive archive, YouTube scheduling (if creds present) & GitHub sync")
+    ap.add_argument("--execute", action="store_true", help="Execute Drive archive, YouTube scheduling & GitHub sync")
     ap.add_argument("--drive-and-git-only", action="store_true", help="Allow Drive archive & GitHub push without YouTube OAuth credentials")
     args = ap.parse_args()
 
@@ -291,10 +505,12 @@ def main() -> int:
         print("[MS-11 Sync] BLOCKED: Not all 6 deliverables are QA_VERIFIED on disk yet.", file=sys.stderr)
         return 2
 
-    drive_receipt = sync_to_google_drive(manifest)
-
+    youtube_receipt: dict[str, Any] | None = None
     youtube_status = "PENDING_YOUTUBE_OAUTH_CREDENTIALS"
-    if summary["linked_api_hub_available"] and not args.drive_and_git_only:
+    if not args.drive_and_git_only and YT_OAUTH_TOKEN_PATH.exists():
+        youtube_receipt = sync_to_youtube(manifest)
+        youtube_status = "ALL_6_UPLOADED_SCHEDULED_AND_PLAYLIST_BOUND"
+    elif not args.drive_and_git_only and summary["linked_api_hub_available"]:
         sys.path.insert(0, str(STUDIO_DIR))
         from linked_api_hub import LinkedAPIHub  # type: ignore
 
@@ -302,6 +518,8 @@ def main() -> int:
         health = hub.health_check_all()
         print(json.dumps(health, indent=2))
         youtube_status = "READY_FOR_UPLOAD"
+
+    drive_receipt = sync_to_google_drive(manifest)
 
     receipt = {
         "project_id": manifest["project_id"],
@@ -312,14 +530,23 @@ def main() -> int:
         "google_drive_archive": drive_receipt,
         "youtube_status": youtube_status,
         "youtube_playlist_title": manifest["playlist_title"],
+        "youtube_playlist_id": manifest.get("youtube_playlist_id"),
+        "youtube_upload": youtube_receipt,
     }
     RECEIPT_PATH.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    commit_hash = git_commit_and_push_clean(
-        GITHUB_REPO,
-        ["MS-11"],
-        "feat(ms-11): complete QA_VERIFIED 6-asset render, dual-gate audits & Google Drive archive",
+    # Sync updated completion receipt to Google Drive folder as well
+    existing = gdrive_list_folder_map(DRIVE_SERIES_FOLDER_ID)
+    receipt_fid = gdrive_upload_or_update(RECEIPT_PATH, DRIVE_SERIES_FOLDER_ID, existing)
+    receipt["google_drive_archive"]["masters"]["MS11_COMPLETION_RECEIPT.json"] = receipt_fid
+    RECEIPT_PATH.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    commit_msg = (
+        f"feat(ms-11): schedule all 6 QA_VERIFIED videos & bind YouTube playlist ({manifest.get('youtube_playlist_id')})"
+        if youtube_receipt
+        else "feat(ms-11): complete QA_VERIFIED 6-asset render, dual-gate audits & Google Drive archive"
     )
+    commit_hash = git_commit_and_push_clean(GITHUB_REPO, ["MS-11"], commit_msg)
     receipt["github_commit_hash"] = commit_hash
     print(json.dumps(receipt, indent=2, ensure_ascii=False))
     return 0
