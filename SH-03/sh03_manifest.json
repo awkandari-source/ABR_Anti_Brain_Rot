@@ -52,7 +52,7 @@
       "pillar": "tactile_crafts_and_slow_physics",
       "title": "How Japanese Woodworkers Lock Beams Without Nails or Glue #shorts",
       "duration_target_sec": 45,
-      "publish_at_utc": "2026-12-31T15:00:00Z",
+      "publish_at_utc": "2027-01-01T15:00:00Z",
       "funnel_target": null,
       "playlist_ids": [],
       "sleep_profile": {
@@ -96,7 +96,7 @@
         "quiet_woodshop_room_tone.wav"
       ],
       "narration_hook": "Two pieces of cedar, carved with hand chisels, lock together tightly enough to hold up a temple roof for centuries.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 104,
       "qa_metrics": {
         "file_size_mb": 17.95,
@@ -184,7 +184,7 @@
       "pillar": "tactile_crafts_and_slow_physics",
       "title": "Inside the Tiny Brass Heart That Beats 5 Times a Second #shorts",
       "duration_target_sec": 45,
-      "publish_at_utc": "2027-01-01T15:00:00Z",
+      "publish_at_utc": "2027-01-02T15:00:00Z",
       "funnel_target": null,
       "playlist_ids": [],
       "sleep_profile": {
@@ -227,7 +227,7 @@
         "delicate_brass_gear_mesh_foley.wav"
       ],
       "narration_hook": "Every second you read on a mechanical watch is sliced into five tiny fractions by a spring thinner than a human hair.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 105,
       "qa_metrics": {
         "file_size_mb": 19.83,
@@ -315,7 +315,7 @@
       "pillar": "earths_slowest_clocks_funnel",
       "title": "The 400-Year-Old Arctic Shark That Swims at 1 MPH #shorts",
       "duration_target_sec": 50,
-      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "publish_at_utc": "2027-01-03T15:00:00Z",
       "funnel_target": "Earths_Slowest_Clocks_Playlist",
       "funnel_playlist_id": "PLdWSOapYjkZc",
       "playlist_ids": [
@@ -361,7 +361,7 @@
         "muffled_underwater_hydrophone_ambience.wav"
       ],
       "narration_hook": "Moving at less than one mile per hour in near-freezing water, this shark takes a century and a half just to reach adulthood.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 116,
       "qa_metrics": {
         "file_size_mb": 20.19,
@@ -453,7 +453,7 @@
       "pillar": "attention_and_media_literacy",
       "title": "What a 2-Second Video Cut Actually Does to Your Eyes #shorts",
       "duration_target_sec": 45,
-      "publish_at_utc": "2027-01-03T15:00:00Z",
+      "publish_at_utc": "2027-01-04T15:00:00Z",
       "funnel_target": "_H5X8Wmprds",
       "funnel_video_url": "https://www.youtube.com/watch?v=_H5X8Wmprds",
       "playlist_ids": [
@@ -493,7 +493,7 @@
         "soft_foliage_drip_foley.wav"
       ],
       "narration_hook": "Every time a video cuts to a new angle, your eyes perform a rapid reset that keeps your nervous system on alert.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 115,
       "qa_metrics": {
         "file_size_mb": 20.03,
@@ -588,7 +588,7 @@
       "pillar": "attention_and_media_literacy",
       "title": "Why 2 Minutes of Quiet Screen-Free Rest Locks In Memory #shorts",
       "duration_target_sec": 45,
-      "publish_at_utc": "2027-01-04T15:00:00Z",
+      "publish_at_utc": "2027-01-05T15:00:00Z",
       "funnel_target": "G-bjoXHPNwg",
       "funnel_video_url": "https://www.youtube.com/watch?v=G-bjoXHPNwg",
       "playlist_ids": [
@@ -628,7 +628,7 @@
         "distant_single_songbird_ambience.wav"
       ],
       "narration_hook": "When you remove constant screen stimulation for even two minutes, your brain switches into the network that consolidates memory.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 108,
       "qa_metrics": {
         "file_size_mb": 23.0,
@@ -723,7 +723,7 @@
       "pillar": "childrens_bedtime_sub1900k",
       "title": "How a Little Hedgehog Builds Its Cozy Winter Nest (Bedtime Story) #shorts",
       "duration_target_sec": 50,
-      "publish_at_utc": "2027-01-05T16:30:00Z",
+      "publish_at_utc": "2027-01-06T16:30:00Z",
       "funnel_target": "180m_Sleep_Sanctuary_Playlist",
       "funnel_playlist_id": "PLO3jEEgHm_Iw",
       "playlist_ids": [
@@ -776,7 +776,7 @@
         "faint_dusk_woodland_breeze.wav"
       ],
       "narration_hook": "Before the first frost arrives, a small woodland hedgehog spends the quiet evening gathering fallen oak leaves one by one.",
-      "state": "UPLOADED_PRIVATE",
+      "state": "API_SCHEDULED",
       "word_count": 116,
       "qa_metrics": {
         "file_size_mb": 34.09,
@@ -938,5 +938,5 @@
   ],
   "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
   "drive_batch_folder_url": "https://drive.google.com/drive/folders/16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
-  "updated_utc": "2026-11-29T12:42:59Z"
+  "updated_utc": "2026-11-29T12:55:04Z"
 }
