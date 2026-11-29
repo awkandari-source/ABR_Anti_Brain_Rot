@@ -1,0 +1,16 @@
+# Large media binaries & intermediate builds
+*.mp4
+*.wav
+*.m4a
+*.aac
+build/
+
+# OAuth credentials (NEVER commit to Git)
+/tmp/yt_oauth/
+*client_secret*.json
+*token*.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,32 @@
+{
+  "episode_id": "ABR_FS01",
+  "sop_version": "ABR-AG-SOP-v2.1",
+  "overall_status": "PASS",
+  "metrics": {
+    "duration_seconds": 28800.08,
+    "luminance_pct": {
+      "0m": 20.018,
+      "90m": 20.009,
+      "240m": 20.009,
+      "479m": 20.009
+    },
+    "integrated_lufs": {
+      "1m": -22.2,
+      "90m": -22.2,
+      "240m": -22.2,
+      "470m": -22.2
+    },
+    "blue_to_red_ratio": 0.4888
+  },
+  "gates": {
+    "duration_28800s_pass": true,
+    "h264_high_profile_pass": true,
+    "aac_48khz_stereo_pass": true,
+    "daylight_2800k_balance_pass": true,
+    "steady_luminance_20pct_pass": true,
+    "steady_masking_lufs_pass": true,
+    "speech_detected": false,
+    "music_detected": false,
+    "static_frame_motion_delta_pct": 0.0
+  }
+}

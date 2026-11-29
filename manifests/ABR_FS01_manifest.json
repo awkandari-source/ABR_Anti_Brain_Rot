@@ -1,0 +1,67 @@
+{
+  "sop_version": "ABR-AG-SOP-v2.1",
+  "channel": "@ABR-AntiBrainRot",
+  "series": "Focus Sanctuaries",
+  "episode_id": "ABR_FS01",
+  "title": "8-Hour Architectural Courtyard & Stone Rain | Static Screen for Deep Work, Zero Speech, No Music",
+  "duration_seconds": 28800,
+  "duration_minutes": 480,
+  "assets": {
+    "static_source_image": "assets/raw/ABR_FS01_static_2800K.png",
+    "calibrated_static_image": "build/ABR_FS01_static_calibrated_2800K.png",
+    "raw_foley_wav": "build/ABR_FS01_8hr_courtyard_foley_raw.wav",
+    "final_master_mp4": "output/ABR_FS01_8hr_ArchitecturalCourtyardRain_1080p.mp4",
+    "qc_report_json": "output/ABR_FS01_qc_report.json"
+  },
+  "video_spec": {
+    "codec": "libx264",
+    "profile": "high",
+    "tune": "stillimage",
+    "x264_params": "8x8dct=1:cabac=1",
+    "resolution": "1920x1080",
+    "fps": 24,
+    "gop_size": 240,
+    "pix_fmt": "yuv420p",
+    "crf": 20,
+    "preset": "medium",
+    "max_pixel_motion_delta_pct": 0.0,
+    "target_color_temp_kelvin": 2800,
+    "steady_luminance_pct": 20.0
+  },
+  "audio_spec": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "codec": "aac",
+    "bitrate": "192k",
+    "speech_allowed": false,
+    "music_allowed": false,
+    "looped_segments_allowed": false,
+    "ultradian_cycle_seconds": 5400,
+    "limiter_ceiling": 0.72,
+    "steady_target_lufs": -22.0
+  },
+  "youtube_metadata": {
+    "category_id": "27",
+    "privacy_status": "private",
+    "made_for_kids": false,
+    "default_language": "en",
+    "tags": [
+      "ABR Anti Brain Rot",
+      "8 hour study rain",
+      "office focus background",
+      "static screen rain sounds",
+      "no music work ambience",
+      "no talking rain sounds",
+      "deep work background noise",
+      "courtyard rain sounds"
+    ],
+    "chapters": [
+      { "timestamp": "00:00:00", "title": "Block 1: Morning Deep Focus (00:00 – 01:30)" },
+      { "timestamp": "01:30:00", "title": "Block 2: Analytical & Document Flow (01:30 – 03:00)" },
+      { "timestamp": "03:00:00", "title": "Block 3: Midday Steady Masking (03:00 – 04:30)" },
+      { "timestamp": "04:30:00", "title": "Block 4: Afternoon Execution Block (04:30 – 06:00)" },
+      { "timestamp": "06:00:00", "title": "Block 5: Late-Day Review & Wrap-Up (06:00 – 08:00)" }
+    ],
+    "description": "8 hours of continuous, non-looped rain on limestone courtyard pavers and soft cypress breeze—paired with a 100% motionless static frame calibrated to eye-safe ~2800K morning daylight for secondary office monitors.\n\n• Zero speech, zero music, zero sudden thunder or distracting motion\n• 100% static frame (0% pixel movement) at steady 20% luminance to prevent eye fatigue\n• Steady -22 LUFS pink-slope acoustic floor to mask office chatter and street noise, with subtle 90-minute ultradian breeze shifts\n\n00:00:00 Block 1: Morning Deep Focus\n01:30:00 Block 2: Analytical & Document Flow\n03:00:00 Block 3: Midday Steady Masking\n04:30:00 Block 4: Afternoon Execution Block\n06:00:00 Block 5: Late-Day Review & Wrap-Up"
+  }
+}

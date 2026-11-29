@@ -1,0 +1,27 @@
+{
+  "sop_version": "ABR-AG-SOP-v2.1",
+  "channel": "@ABR-AntiBrainRot",
+  "playlist_title": "ABR Static 8-Hour Sanctuaries (Zero Speech • No Music)",
+  "drive_parent_folder_id": "1mlAlS_xpEn11gUGyKi_zuQiDZ0Co9Ay9",
+  "synced_episodes": [
+    {
+      "episode_id": "ABR_FS01",
+      "youtube_status": "PENDING_OAUTH_TOKEN",
+      "youtube_url": null,
+      "privacy_status": "private",
+      "publish_at_utc": "2026-12-07T05:00:00Z",
+      "drive_synced": true,
+      "drive_files": {
+        "manifest_id": "1jC652NZGJ6uP7tRayE1hkqUHD6GPVPzn",
+        "qc_report_id": "1RKDrVsgIOlLFJbtd2Vye6BIBS2sM54yp",
+        "master_mp4_id": "14v5t60frVeqBwff40TSlh-hfEaSnpUjM"
+      }
+    }
+  ],
+  "skipped_episodes": [
+    {
+      "episode_id": "ABR_NS04",
+      "reason": "manifest_and_qc_report_not_found"
+    }
+  ]
+}
