@@ -1,7 +1,7 @@
 {
   "batch_id": "SH-03",
   "manifest_version": "ABR-AG-SOP-v2.1",
-  "updated_utc": "2026-11-29T12:42:59Z",
+  "updated_utc": "2026-11-29T12:51:59Z",
   "assets": [
     {
       "asset_id": "SH03_E01_KanawaTsugi_45s",
@@ -59,38 +59,47 @@
     {
       "asset_id": "SH03_E04_JumpCutEyes_45s",
       "title": "What a 2-Second Video Cut Actually Does to Your Eyes #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2027-01-03T15:00:00Z",
       "duration_sec": 45.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.8,
       "voice_sep_db": 52.4,
       "drive_folder_id": "1ok0LEU3YFpuiyrsnrvbwotLMgWwzqXZt",
-      "drive_mp4_id": "1G0yBirCuiQElfJ872sKtbX6Bgr3HJIUY"
+      "drive_mp4_id": "1G0yBirCuiQElfJ872sKtbX6Bgr3HJIUY",
+      "youtube_video_id": "1l0pxEg5Xns",
+      "youtube_url": "https://youtu.be/1l0pxEg5Xns",
+      "uploaded_utc": "2026-11-29T12:51:59Z"
     },
     {
       "asset_id": "SH03_E05_QuietPausesMemory_45s",
       "title": "Why 2 Minutes of Quiet Screen-Free Rest Locks In Memory #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2027-01-04T15:00:00Z",
       "duration_sec": 45.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.8,
       "voice_sep_db": 52.1,
       "drive_folder_id": "1uuEG6R26udEGVpcoqZEz2lzISSLjzOtr",
-      "drive_mp4_id": "1W4cy-K0o2hNqyrq_2Q4E_MrNDeIlfdcm"
+      "drive_mp4_id": "1W4cy-K0o2hNqyrq_2Q4E_MrNDeIlfdcm",
+      "youtube_video_id": "ue4QCcva9hs",
+      "youtube_url": "https://youtu.be/ue4QCcva9hs",
+      "uploaded_utc": "2026-11-29T12:51:59Z"
     },
     {
       "asset_id": "SH03_E06_HedgehogWinterNest_50s",
       "title": "How a Little Hedgehog Builds Its Cozy Winter Nest (Bedtime Story) #shorts",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "publish_at_utc": "2027-01-05T16:30:00Z",
       "duration_sec": 50.0,
       "lufs": -14.0,
       "true_peak_dbtp": -2.8,
       "voice_sep_db": 50.0,
       "drive_folder_id": "1AmYHm3Z5S9yFN0GgIcBmvTVQ1wI5plG9",
-      "drive_mp4_id": "1et8CYWaHjqWB2wk35HwJc85gEb3tsIYc"
+      "drive_mp4_id": "1et8CYWaHjqWB2wk35HwJc85gEb3tsIYc",
+      "youtube_video_id": "J-3gB7uM0KI",
+      "youtube_url": "https://youtu.be/J-3gB7uM0KI",
+      "uploaded_utc": "2026-11-29T12:51:59Z"
     }
   ],
   "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",

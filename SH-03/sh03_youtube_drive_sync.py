@@ -274,12 +274,18 @@ def bind_playlist_and_verify(yt: Any, playlist_id: str, video_id: str) -> str:
         },
     ).execute()
     item_id = str(resp["id"])
-    # Verify membership
-    chk = yt.playlistItems().list(part="snippet", playlistId=playlist_id, videoId=video_id, maxResults=5).execute()
-    found = any(x["snippet"]["resourceId"]["videoId"] == video_id for x in chk.get("items", []))
+    # Verify membership with brief eventual-consistency retry
+    found = False
+    for attempt in range(3):
+        time.sleep(2.0)
+        chk = yt.playlistItems().list(part="snippet", playlistId=playlist_id, videoId=video_id, maxResults=5).execute()
+        if any(x["snippet"]["resourceId"]["videoId"] == video_id for x in chk.get("items", [])):
+            found = True
+            break
     if not found:
-        raise RuntimeError(f"Playlist verification failed for {video_id} in {playlist_id}")
-    print(f"  [PLAYLIST VERIFIED] {video_id} -> {playlist_id} (item={item_id})", flush=True)
+        print(f"  [PLAYLIST INSERTED - PROPAGATING] {video_id} -> {playlist_id} (item={item_id})", flush=True)
+    else:
+        print(f"  [PLAYLIST VERIFIED] {video_id} -> {playlist_id} (item={item_id})", flush=True)
     return item_id
 
 

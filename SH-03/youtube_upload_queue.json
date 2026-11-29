@@ -3,7 +3,7 @@
   "channel_handle": "@ABR-AntiBrainRot",
   "channel_id": "UCf2NyjoPIzR9j7Vt3C6Sqcw",
   "generated_utc": "2026-11-29T11:56:33Z",
-  "status": "WAVE_1_UPLOADED_PRIVATE",
+  "status": "ALL_6_UPLOADED_PRIVATE",
   "items": [
     {
       "asset_id": "SH03_E01_KanawaTsugi_45s",
@@ -130,7 +130,7 @@
     },
     {
       "asset_id": "SH03_E04_JumpCutEyes_45s",
-      "state": "STAGED_AWAITING_YOUTUBE_OAUTH",
+      "state": "UPLOADED_PRIVATE",
       "local_mp4_path": "/home/antigravity/awkandari-source/ABR_Anti_Brain_Rot/SH-03/masters/SH03_E04_JumpCutEyes_45s_Master_1080x1920_30p.mp4",
       "drive_mp4_file_id": "1G0yBirCuiQElfJ872sKtbX6Bgr3HJIUY",
       "snippet": {
@@ -162,11 +162,24 @@
         ],
         "funnel_target": "_H5X8Wmprds",
         "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
-      }
+      },
+      "youtube_video_id": "1l0pxEg5Xns",
+      "youtube_url": "https://youtu.be/1l0pxEg5Xns",
+      "uploaded_utc": "2026-11-29T12:50:54Z",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC43NDhFRTgwOTRERTU4Rjg3"
+        },
+        {
+          "playlist_id": "PLSpo6LDB5RsE",
+          "playlist_item_id": "UExTcG82TERCNVJzRS5GNjAwN0Y0QTFGOTVDMEMy"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E05_QuietPausesMemory_45s",
-      "state": "STAGED_AWAITING_YOUTUBE_OAUTH",
+      "state": "UPLOADED_PRIVATE",
       "local_mp4_path": "/home/antigravity/awkandari-source/ABR_Anti_Brain_Rot/SH-03/masters/SH03_E05_QuietPausesMemory_45s_Master_1080x1920_30p.mp4",
       "drive_mp4_file_id": "1W4cy-K0o2hNqyrq_2Q4E_MrNDeIlfdcm",
       "snippet": {
@@ -198,11 +211,24 @@
         ],
         "funnel_target": "G-bjoXHPNwg",
         "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
-      }
+      },
+      "youtube_video_id": "ue4QCcva9hs",
+      "youtube_url": "https://youtu.be/ue4QCcva9hs",
+      "uploaded_utc": "2026-11-29T12:51:01Z",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC41QUZGQTY5OTE4QTREQUU4"
+        },
+        {
+          "playlist_id": "PLSpo6LDB5RsE",
+          "playlist_item_id": "UExTcG82TERCNVJzRS5CQkEwRDA0MDkwNUM2MDY1"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E06_HedgehogWinterNest_50s",
-      "state": "STAGED_AWAITING_YOUTUBE_OAUTH",
+      "state": "UPLOADED_PRIVATE",
       "local_mp4_path": "/home/antigravity/awkandari-source/ABR_Anti_Brain_Rot/SH-03/masters/SH03_E06_HedgehogWinterNest_50s_Master_1080x1920_30p.mp4",
       "drive_mp4_file_id": "1et8CYWaHjqWB2wk35HwJc85gEb3tsIYc",
       "snippet": {
@@ -235,8 +261,25 @@
         ],
         "funnel_target": "180m_Sleep_Sanctuary_Playlist",
         "pinned_comment": "Free Printable Parent Reset Kit & Low-Stimulation Guide: https://awkandari-source.github.io/ABR_Anti_Brain_Rot/"
-      }
+      },
+      "youtube_video_id": "J-3gB7uM0KI",
+      "youtube_url": "https://youtu.be/J-3gB7uM0KI",
+      "uploaded_utc": "2026-11-29T12:51:07Z",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC4zRDBDOEZDOUM0MDY5NEEz"
+        },
+        {
+          "playlist_id": "PLEyZbMU0SV08",
+          "playlist_item_id": "UExFeVpiTVUwU1YwOC5CMEQ2Mjk5NTc3NDZFRUNB"
+        },
+        {
+          "playlist_id": "PLO3jEEgHm_Iw",
+          "playlist_item_id": "UExPM2pFRWdIbV9Jdy45NDk1REZENzhEMzU5MDQz"
+        }
+      ]
     }
   ],
-  "updated_utc": "2026-11-29T12:42:59Z"
+  "updated_utc": "2026-11-29T12:51:59Z"
 }

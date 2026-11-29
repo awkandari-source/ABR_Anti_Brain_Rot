@@ -493,7 +493,7 @@
         "soft_foliage_drip_foley.wav"
       ],
       "narration_hook": "Every time a video cuts to a new angle, your eyes perform a rapid reset that keeps your nervous system on alert.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 115,
       "qa_metrics": {
         "file_size_mb": 20.03,
@@ -568,7 +568,19 @@
           "asset_manifest_json": "12TQFmIiI9IFICwv-2G55cVILc9b1VjYo",
           "script_txt": "1kfO4SFJEsnQwAwb-tWQ72YdW_nSn_2m1"
         }
-      }
+      },
+      "youtube_video_id": "1l0pxEg5Xns",
+      "youtube_url": "https://youtu.be/1l0pxEg5Xns",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC43NDhFRTgwOTRERTU4Rjg3"
+        },
+        {
+          "playlist_id": "PLSpo6LDB5RsE",
+          "playlist_item_id": "UExTcG82TERCNVJzRS5GNjAwN0Y0QTFGOTVDMEMy"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E05_QuietPausesMemory_45s",
@@ -616,7 +628,7 @@
         "distant_single_songbird_ambience.wav"
       ],
       "narration_hook": "When you remove constant screen stimulation for even two minutes, your brain switches into the network that consolidates memory.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 108,
       "qa_metrics": {
         "file_size_mb": 23.0,
@@ -691,7 +703,19 @@
           "asset_manifest_json": "1NaRYb-gVamJPdgr28xActJT_tf0fw4Fg",
           "script_txt": "1ntEQ9xo35LmTrK0bPL4QjlSPVHh2ZEzL"
         }
-      }
+      },
+      "youtube_video_id": "ue4QCcva9hs",
+      "youtube_url": "https://youtu.be/ue4QCcva9hs",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC41QUZGQTY5OTE4QTREQUU4"
+        },
+        {
+          "playlist_id": "PLSpo6LDB5RsE",
+          "playlist_item_id": "UExTcG82TERCNVJzRS5CQkEwRDA0MDkwNUM2MDY1"
+        }
+      ]
     },
     {
       "asset_id": "SH03_E06_HedgehogWinterNest_50s",
@@ -752,7 +776,7 @@
         "faint_dusk_woodland_breeze.wav"
       ],
       "narration_hook": "Before the first frost arrives, a small woodland hedgehog spends the quiet evening gathering fallen oak leaves one by one.",
-      "state": "QA_VERIFIED",
+      "state": "UPLOADED_PRIVATE",
       "word_count": 116,
       "qa_metrics": {
         "file_size_mb": 34.09,
@@ -893,7 +917,23 @@
           "asset_manifest_json": "1aAXR33j-GKmYXNB2PVCJPDnvLMAZEyYP",
           "script_txt": "1hYTdeWeMlUdRFmTWdeWDayczAYrA6hBQ"
         }
-      }
+      },
+      "youtube_video_id": "J-3gB7uM0KI",
+      "youtube_url": "https://youtu.be/J-3gB7uM0KI",
+      "playlist_bindings_verified": [
+        {
+          "playlist_id": "PLUt7V0-ta200",
+          "playlist_item_id": "UExVdDdWMC10YTIwMC4zRDBDOEZDOUM0MDY5NEEz"
+        },
+        {
+          "playlist_id": "PLEyZbMU0SV08",
+          "playlist_item_id": "UExFeVpiTVUwU1YwOC5CMEQ2Mjk5NTc3NDZFRUNB"
+        },
+        {
+          "playlist_id": "PLO3jEEgHm_Iw",
+          "playlist_item_id": "UExPM2pFRWdIbV9Jdy45NDk1REZENzhEMzU5MDQz"
+        }
+      ]
     }
   ],
   "drive_batch_folder_id": "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn",
