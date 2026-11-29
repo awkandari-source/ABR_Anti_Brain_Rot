@@ -349,18 +349,45 @@ TARGET_ASSETS: tuple[AssetSpec, ...] = (
 # OAuth2 Authentication (Google Drive v3 + YouTube Data API v3)
 # ---------------------------------------------------------------------------
 
-def get_google_credentials(client_secret_path: Path, token_path: Path) -> Any:
-    """Authenticate using local OAuth credentials (`client_secret.json` / `token.json`)."""
+YT_ONLY_SCOPES = [
+    "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/youtube.upload",
+]
+
+
+def get_google_credentials(
+    client_secret_path: Path,
+    token_path: Path,
+    use_gdrive_cli: bool = False,
+) -> tuple[Any, bool]:
+    """Authenticate using local OAuth credentials (`client_secret.json` / `token.json`).
+
+    Returns `(creds, using_gdrive_cli)`. If `token.json` has YouTube scopes and
+    `gdrive` CLI is available on PATH (or `--use-gdrive-cli` is set), Drive ops
+    automatically use the authenticated `gdrive` CLI while YouTube ops use OAuth.
+    """
     from google.auth.transport.requests import Request  # type: ignore
     from google.oauth2.credentials import Credentials  # type: ignore
     from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
 
+    gdrive_available = shutil.which("gdrive") is not None
+    req_scopes = YT_ONLY_SCOPES if use_gdrive_cli else OAUTH_SCOPES
+
     creds = None
     if token_path.exists():
-        creds = Credentials.from_authorized_user_file(str(token_path), OAUTH_SCOPES)
-        if creds and not creds.has_scopes(OAUTH_SCOPES):
-            print("[OAuth] Existing token is missing required Drive/YouTube scopes; re-authorizing...")
+        raw_creds = Credentials.from_authorized_user_file(str(token_path))
+        if raw_creds.has_scopes(OAUTH_SCOPES) and not use_gdrive_cli:
+            creds = raw_creds
+            using_cli = False
+        elif raw_creds.has_scopes(YT_ONLY_SCOPES) and gdrive_available:
+            creds = raw_creds
+            using_cli = True
+        else:
+            print("[OAuth] Existing token is missing required scopes; re-authorizing...")
             creds = None
+            using_cli = use_gdrive_cli
+    else:
+        using_cli = use_gdrive_cli
 
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
@@ -373,30 +400,46 @@ def get_google_credentials(client_secret_path: Path, token_path: Path) -> Any:
                     "Pass --client-secret /path/to/client_secret.json or set GOOGLE_CLIENT_SECRET_PATH."
                 )
             print(f"[OAuth] Running local OAuth flow using {client_secret_path}...")
-            flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), OAUTH_SCOPES)
+            flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), req_scopes)
             creds = flow.run_local_server(port=0)
         token_path.parent.mkdir(parents=True, exist_ok=True)
         token_path.write_text(creds.to_json(), encoding="utf-8")
         print(f"[OAuth] Saved refreshed credentials to {token_path}")
 
-    return creds
+    return creds, using_cli
 
 
-def build_google_services(client_secret_path: Path, token_path: Path) -> tuple[Any, Any]:
+def build_google_services(
+    client_secret_path: Path,
+    token_path: Path,
+    use_gdrive_cli: bool = False,
+) -> tuple[Any, Any]:
     from googleapiclient.discovery import build  # type: ignore
 
-    creds = get_google_credentials(client_secret_path, token_path)
-    drive = build("drive", "v3", credentials=creds)
+    creds, using_cli = get_google_credentials(client_secret_path, token_path, use_gdrive_cli=use_gdrive_cli)
+    drive = None if using_cli else build("drive", "v3", credentials=creds)
+    if using_cli:
+        print("[Drive] Using authenticated `gdrive` CLI backend.")
     youtube = build("youtube", "v3", credentials=creds)
     return drive, youtube
 
 
 # ---------------------------------------------------------------------------
-# Google Drive v3 Download & Upload Helpers
+# Google Drive v3 / gdrive CLI Download & Upload Helpers
 # ---------------------------------------------------------------------------
 
 def drive_list_folder_map(drive: Any, folder_id: str) -> dict[str, str]:
     """Return {filename: file_id} for non-trashed items in a Drive folder."""
+    if drive is None:
+        res = subprocess.run(
+            ["gdrive", "readonly", "ls", folder_id, "--json"],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        items = json.loads(res.stdout) if res.stdout.strip() else []
+        return {item["name"]: item["id"] for item in items}
+
     result: dict[str, str] = {}
     page_token: str | None = None
     while True:
@@ -422,10 +465,24 @@ def drive_download_file(
     dest_path: Path,
     force: bool = False,
 ) -> Path:
-    """Download a binary or text file from Google Drive with resumable chunking."""
+    """Download a binary or text file from Google Drive."""
+    dest_path.parent.mkdir(parents=True, exist_ok=True)
+
+    if drive is None:
+        if not force and dest_path.exists() and dest_path.stat().st_size > 0:
+            print(f"  [DRIVE CACHED] {dest_path.name} ({dest_path.stat().st_size:,} bytes)")
+            return dest_path
+        subprocess.run(
+            ["gdrive", "readonly", "download", file_id, "--out", str(dest_path)],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        print(f"  [DRIVE DOWNLOADED] {dest_path.name} ({dest_path.stat().st_size:,} bytes)")
+        return dest_path
+
     from googleapiclient.http import MediaIoBaseDownload  # type: ignore
 
-    dest_path.parent.mkdir(parents=True, exist_ok=True)
     meta = drive.files().get(
         fileId=file_id,
         fields="id, name, size",
@@ -463,6 +520,37 @@ def drive_upload_or_update(
     mime_type: str | None = None,
 ) -> str:
     """Upload a file to Google Drive or update it in place if the filename exists."""
+    name = local_path.name
+    if drive is None:
+        if name in existing_map:
+            fid = existing_map[name]
+            subprocess.run(
+                ["gdrive", "mutate", "update", fid, str(local_path)],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+            print(f"  [DRIVE UPDATED] {name} -> {fid}")
+            return fid
+        res = subprocess.run(
+            ["gdrive", "mutate", "upload", str(local_path), "--parent", folder_id, "--json"],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        fid = ""
+        try:
+            fid = json.loads(res.stdout).get("id", "")
+        except Exception:
+            m = re.search(r"ID:\s*([A-Za-z0-9_-]+)", res.stdout)
+            if m:
+                fid = m.group(1)
+        if not fid:
+            fid = drive_list_folder_map(None, folder_id).get(name, "")
+        existing_map[name] = fid
+        print(f"  [DRIVE UPLOADED] {name} -> {fid}")
+        return fid
+
     from googleapiclient.http import MediaFileUpload  # type: ignore
 
     if mime_type is None:
@@ -478,7 +566,6 @@ def drive_upload_or_update(
         }.get(ext, "application/octet-stream")
 
     media = MediaFileUpload(str(local_path), mimetype=mime_type, resumable=True)
-    name = local_path.name
     if name in existing_map:
         fid = existing_map[name]
         drive.files().update(
@@ -962,6 +1049,7 @@ def main() -> int:
     )
     ap.add_argument("--force-download", action="store_true", help="Re-download files even if cached locally")
     ap.add_argument("--force-upload", action="store_true", help="Re-upload even if manifest already has video ID")
+    ap.add_argument("--use-gdrive-cli", action="store_true", help="Use authenticated gdrive CLI for Drive ops")
     ap.add_argument("--no-git-push", action="store_true", help="Commit locally without pushing to origin")
     args = ap.parse_args()
 
@@ -972,7 +1060,7 @@ def main() -> int:
     quota = QuotaGuard(args.quota_ledger)
     print(f"[Quota] Remaining before run: {quota.remaining} / {QUOTA_SOFT_CAP} soft cap")
 
-    drive, yt = build_google_services(args.client_secret, args.token)
+    drive, yt = build_google_services(args.client_secret, args.token, use_gdrive_cli=args.use_gdrive_cli)
     ch_resp = yt.channels().list(part="snippet", mine=True).execute()
     ch_item = ch_resp["items"][0]
     print(f"[YouTube] Authenticated channel: {ch_item['snippet']['title']} ({ch_item['snippet'].get('customUrl')})")
@@ -1154,6 +1242,7 @@ def main() -> int:
 
     # 7. Commit & push updated metadata/index files to GitHub
     commit_paths = [
+        Path(__file__).name,
         INDEX_MD_PATH.name,
         INDEX_TRACKER_PATH.name,
         INDEX_CSV_PATH.name,

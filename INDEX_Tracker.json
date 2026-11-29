@@ -1,0 +1,67 @@
+{
+  "updated_utc": "2026-11-29T11:51:22.242536+00:00",
+  "quota_controller": {
+    "daily_cap": 10000,
+    "soft_cap": 9200,
+    "units_used": 8500,
+    "units_remaining": 700
+  },
+  "assets": {
+    "ABR_SH_Washi_45s": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "b7rDxN2_Z84",
+      "youtube_url": "https://youtu.be/b7rDxN2_Z84",
+      "publish_at_utc": "2026-12-31T15:00:00Z",
+      "playlist_ids": [
+        "PLY-xpre4jtzU",
+        "PLUt7V0-ta200"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": false
+    },
+    "MS03_S03_E01": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "ltUTyuAFvig",
+      "youtube_url": "https://youtu.be/ltUTyuAFvig",
+      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "playlist_ids": [
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true
+    },
+    "MS03_S03_E02": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "dFUSECaJT2c",
+      "youtube_url": "https://youtu.be/dFUSECaJT2c",
+      "publish_at_utc": "2027-01-09T15:00:00Z",
+      "playlist_ids": [
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true
+    },
+    "MS03_S03_E03": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "aWDQPhG2Hx0",
+      "youtube_url": "https://youtu.be/aWDQPhG2Hx0",
+      "publish_at_utc": "2027-01-16T15:00:00Z",
+      "playlist_ids": [
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true
+    },
+    "MS03_S03_E04": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "VxZpJ9Sc-xk",
+      "youtube_url": "https://youtu.be/VxZpJ9Sc-xk",
+      "publish_at_utc": "2027-01-23T15:00:00Z",
+      "playlist_ids": [
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true
+    }
+  }
+}
