@@ -1,0 +1,137 @@
+{
+  "project_id": "MS-11",
+  "series_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
+  "channel_handle": "@ABR-AntiBrainRot",
+  "playlist_title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water",
+  "google_drive_folder_name": "MS11_Silent_Machines",
+  "google_drive_folder_id": "1BYztSxcfE2G_MfvtkME-UiHLLSICsq-Z",
+  "sop_profile": "SOP-03",
+  "encoding_spec": {
+    "resolution": "1920x1080",
+    "fps": "24/1",
+    "video_codec": "libx264",
+    "x264_params": "8x8dct=1:cabac=1",
+    "h264_profile": "High",
+    "color_space": "bt709",
+    "movflags": "+faststart",
+    "audio_codec": "aac",
+    "audio_bitrate": "192k",
+    "sample_rate": 48000
+  },
+  "audio_qc_thresholds": {
+    "voice_target_lufs": -14.0,
+    "foley_target_lufs": -26.2,
+    "min_voice_foley_separation_db": 30.0,
+    "true_peak_limiter": "alimiter=limit=0.72",
+    "max_true_peak_dbfs": -2.0,
+    "max_unintended_silence_sec": 0.8,
+    "music_detected": false
+  },
+  "episodes": [
+    {
+      "asset_id": "MS11_E01",
+      "episode_number": 1,
+      "title": "Silent Machines Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand | 15-Min Calm Documentary",
+      "target_duration_sec": 901,
+      "physical_principle": "Subterranean Gravity Flow",
+      "mechanism": "Gently sloping hand-excavated underground galleries tapping mountain alluvial aquifers and delivering cool water across arid plains without mechanical pumps.",
+      "foley_palette": [
+        "Echoing subterranean water trickle",
+        "Damp limestone drip",
+        "Distant breeze down vertical ventilation shafts"
+      ],
+      "source_citation": "UNESCO World Heritage Centre — The Persian Qanat (Ref. 1506)",
+      "source_url": "https://whc.unesco.org/en/list/1506/",
+      "comp_chapter_start": "00:00:00",
+      "master_file": "MS11_E01/MS11_E01_15m_Master.mp4",
+      "status": "PENDING_STUDIO_RENDER"
+    },
+    {
+      "asset_id": "MS11_E02",
+      "episode_number": 2,
+      "title": "Silent Machines Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice | 15-Min Calm Documentary",
+      "target_duration_sec": 901,
+      "physical_principle": "Evaporative & Night-Sky Radiative Cooling",
+      "mechanism": "Mud-brick windcatcher towers channeling prevailing breezes over subterranean water channels paired with thick conical adobe domes radiating heat into clear desert skies to freeze winter ice.",
+      "foley_palette": [
+        "Dry desert wind whistling through clay louvers",
+        "Soft underground channel water ripple",
+        "Subtle adobe thermal crackle"
+      ],
+      "source_citation": "UNESCO World Heritage Centre — Historic City of Yazd (Ref. 1544)",
+      "source_url": "https://whc.unesco.org/en/list/1544/",
+      "comp_chapter_start": "00:15:01",
+      "master_file": "MS11_E02/MS11_E02_15m_Master.mp4",
+      "status": "PENDING_STUDIO_RENDER"
+    },
+    {
+      "asset_id": "MS11_E03",
+      "episode_number": 3,
+      "title": "Silent Machines Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry | 15-Min Calm Documentary",
+      "target_duration_sec": 901,
+      "physical_principle": "Static Friction & Gravitational Load Distribution",
+      "mechanism": "Carefully selected, heart-wedged, and gravity-balanced fieldstones locking together through friction and drainage permeability without mortar.",
+      "foley_palette": [
+        "Crisp dry stone-on-stone contact",
+        "Soft upland heather wind",
+        "Distant pasture stillness"
+      ],
+      "source_citation": "UNESCO Intangible Cultural Heritage — Art of Dry Stone Walling, Knowledge and Techniques (01393)",
+      "source_url": "https://ich.unesco.org/en/RL/art-of-dry-stone-walling-knowledge-and-techniques-01393",
+      "comp_chapter_start": "00:30:02",
+      "master_file": "MS11_E03/MS11_E03_15m_Master.mp4",
+      "status": "PENDING_STUDIO_RENDER"
+    },
+    {
+      "asset_id": "MS11_E04",
+      "episode_number": 4,
+      "title": "Silent Machines Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table | 15-Min Documentary",
+      "target_duration_sec": 901,
+      "physical_principle": "Thermal Mass & Monsoon Groundwater Harvesting",
+      "mechanism": "Multi-tiered subterranean sandstone corridors descending to seasonal water tables while shading deep galleries to lower ambient air temperatures.",
+      "foley_palette": [
+        "Quiet footsteps descending stone steps",
+        "Calm cistern water lap",
+        "Faint subterranean gallery echo"
+      ],
+      "source_citation": "UNESCO World Heritage Centre — Rani-ki-Vav (The Queen's Stepwell) at Patan, Gujarat (Ref. 922)",
+      "source_url": "https://whc.unesco.org/en/list/922/",
+      "comp_chapter_start": "00:45:03",
+      "master_file": "MS11_E04/MS11_E04_15m_Master.mp4",
+      "status": "PENDING_STUDIO_RENDER"
+    },
+    {
+      "asset_id": "MS11_E05",
+      "episode_number": 5,
+      "title": "Silent Machines Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop | 15-Min Finale",
+      "target_duration_sec": 901,
+      "physical_principle": "Precision Hydraulic Gradient",
+      "mechanism": "Water-level surveyed masonry channels and three-tiered limestone arcades carrying spring water across valleys at an average slope of 34 centimeters per kilometer.",
+      "foley_palette": [
+        "Steady limestone channel flow",
+        "Distant river valley breeze",
+        "Soft water splash in masonry basins"
+      ],
+      "source_citation": "UNESCO World Heritage Centre — Pont du Gard (Roman Aqueduct) (Ref. 344)",
+      "source_url": "https://whc.unesco.org/en/list/344/",
+      "comp_chapter_start": "01:00:04",
+      "master_file": "MS11_E05/MS11_E05_15m_Master.mp4",
+      "status": "PENDING_STUDIO_RENDER"
+    }
+  ],
+  "compilation": {
+    "asset_id": "MS11_COMP_75m_FullSeries.mp4",
+    "title": "Silent Machines: How Ancient Builders Mastered Gravity, Wind & Water | Complete 75-Minute Documentary (Ep. 1–5)",
+    "assembly_mode": "concat_stream_copy",
+    "target_duration_sec": 4505,
+    "chapters": [
+      {"start": "00:00:00", "start_ms": 0, "end_ms": 901000, "title": "Ep. 1: Persian Qanats — The Underground Rivers Carved by Hand"},
+      {"start": "00:15:01", "start_ms": 901000, "end_ms": 1802000, "title": "Ep. 2: Badgirs & Yakhchāl — Catching Desert Wind to Freeze Ice"},
+      {"start": "00:30:02", "start_ms": 1802000, "end_ms": 2703000, "title": "Ep. 3: Dry-Stone Walls — Gravity, Friction & Mortarless Geometry"},
+      {"start": "00:45:03", "start_ms": 2703000, "end_ms": 3604000, "title": "Ep. 4: Stepwells of Gujarat — Architecture Carved Into the Water Table"},
+      {"start": "01:00:04", "start_ms": 3604000, "end_ms": 4505000, "title": "Ep. 5: Roman Aqueducts — Fifty Miles of Water at a Millimeter Drop"}
+    ],
+    "master_file": "MS11_COMP_75m_FullSeries.mp4",
+    "status": "PENDING_STUDIO_RENDER"
+  }
+}

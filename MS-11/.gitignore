@@ -1,0 +1,7 @@
+*.mp4
+*.wav
+*.mkv
+*.mov
+*.tmp
+__pycache__/
+quarantine/
