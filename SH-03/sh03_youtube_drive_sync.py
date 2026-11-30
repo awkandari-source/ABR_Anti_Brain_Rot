@@ -43,18 +43,17 @@ DRIVE_ROOT_ID = "1mlAlS_xpEn11gUGyKi_zuQiDZ0Co9Ay9"
 DRIVE_BATCH_FOLDER_NAME = "SH-03_Tactile_Crafts_Deep_Time_Rest_Shorts"
 DRIVE_BATCH_FOLDER_ID = "16tTPeyGenPmdvBgQDW4x4uHyB_Dl44sn"
 
-YT_SCOPES = [
-    "https://www.googleapis.com/auth/youtube",
-    "https://www.googleapis.com/auth/youtube.upload",
-]
+SCRIPTS_DIR = REPO_ROOT / "scripts"
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
 
-DEFAULT_CRED_SEARCH_DIRS = [
-    Path("/home/antigravity/upload"),
-    REPO_ROOT,
-    SH03_DIR,
-    Path.home(),
-    Path.home() / ".config/abr_youtube",
-]
+from abr_youtube_auth import (  # noqa: E402
+    CLIENT_SECRET_PATH,
+    OAUTH_DIR,
+    TOKEN_PATH,
+    YOUTUBE_SCOPES as YT_SCOPES,
+    get_youtube_service,
+)
 
 
 def gdrive_extract_id(out_str: Any) -> str:
@@ -137,84 +136,16 @@ def ensure_mp4_downloaded(item: dict[str, Any]) -> Path:
     return local_path
 
 
-def find_credential_file(explicit: str | None, patterns: list[str], env_var: str) -> Path | None:
-    if explicit:
-        p = Path(explicit).expanduser()
-        return p if p.exists() else p
-    env_val = os.environ.get(env_var)
-    if env_val and Path(env_val).exists():
-        return Path(env_val)
-    for d in DEFAULT_CRED_SEARCH_DIRS:
-        if not d.exists():
-            continue
-        for pat in patterns:
-            matches = sorted(d.glob(pat))
-            if matches:
-                return matches[0]
-    return None
-
-
 def authenticate_youtube(
-    client_secret_path: Path | None,
-    token_path: Path | None,
     *,
     print_auth_url: bool = False,
     auth_code: str | None = None,
 ) -> Any:
-    from google.auth.transport.requests import Request
-    from google.oauth2.credentials import Credentials
-    from google_auth_oauthlib.flow import Flow
-    from googleapiclient.discovery import build
-
-    creds = None
-    save_token_path = token_path or (Path.home() / ".config/abr_youtube/token.json")
-
-    if token_path and token_path.exists():
-        creds = Credentials.from_authorized_user_file(str(token_path), YT_SCOPES)
-
-    if creds and creds.expired and creds.refresh_token:
-        print(f"[OAuth] Refreshing expired YouTube token at {token_path}...", flush=True)
-        creds.refresh(Request())
-        save_token_path.parent.mkdir(parents=True, exist_ok=True)
-        save_token_path.write_text(creds.to_json(), encoding="utf-8")
-
-    if not creds or not creds.valid:
-        if not client_secret_path or not client_secret_path.exists():
-            raise FileNotFoundError(
-                "YouTube OAuth credentials not found on this VM.\n"
-                "Please upload either:\n"
-                "  1. Your existing `token.json` (with YouTube upload scope), OR\n"
-                "  2. Your GCP OAuth `client_secret*.json` (I will generate a one-click authorization URL).\n"
-                "Drop the file in chat (stages to /home/antigravity/upload/) or pass --token / --client-secret."
-            )
-        flow = Flow.from_client_secrets_file(
-            str(client_secret_path),
-            scopes=YT_SCOPES,
-            redirect_uri="http://localhost:8080/",
-        )
-        if auth_code:
-            flow.fetch_token(code=auth_code.strip())
-            creds = flow.credentials
-            save_token_path.parent.mkdir(parents=True, exist_ok=True)
-            save_token_path.write_text(creds.to_json(), encoding="utf-8")
-            print(f"[OAuth] Authorized & saved token to {save_token_path}", flush=True)
-        else:
-            auth_url, _ = flow.authorization_url(
-                access_type="offline",
-                include_granted_scopes="true",
-                prompt="consent",
-            )
-            print("\n=== ONE-CLICK YOUTUBE OAUTH AUTHORIZATION URL ===")
-            print(auth_url)
-            print("=================================================\n")
-            if print_auth_url:
-                sys.exit(0)
-            raise RuntimeError(
-                "Authorization required: open the URL above, approve @ABR-AntiBrainRot, "
-                "and re-run with --auth-code <code_from_redirect_url>."
-            )
-
-    return build("youtube", "v3", credentials=creds)
+    return get_youtube_service(
+        scopes=YT_SCOPES,
+        print_auth_url=print_auth_url,
+        auth_code=auth_code,
+    )
 
 
 def upload_short_resumable(
@@ -311,9 +242,7 @@ def execute_youtube_upload(args: argparse.Namespace) -> None:
         print("\nDry-run passed: all selected MP4s are verified locally and ready for YouTube Data API v3 upload.")
         return
 
-    cs_path = find_credential_file(args.client_secret, ["client_secret*.json", "credentials*.json"], "GOOGLE_CLIENT_SECRET_PATH")
-    tk_path = find_credential_file(args.token, ["token*.json", "youtube_token*.json"], "GOOGLE_OAUTH_TOKEN_PATH")
-    yt = authenticate_youtube(cs_path, tk_path, print_auth_url=args.print_auth_url, auth_code=args.auth_code)
+    yt = authenticate_youtube(print_auth_url=args.print_auth_url, auth_code=args.auth_code)
 
     # Confirm authenticated channel
     ch_resp = yt.channels().list(part="snippet", mine=True).execute()

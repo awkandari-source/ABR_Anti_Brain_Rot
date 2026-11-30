@@ -5,10 +5,12 @@
 *.aac
 build/
 
-# OAuth credentials (NEVER commit to Git)
-/tmp/yt_oauth/
+# OAuth credentials & secrets (NEVER commit to Git)
 *client_secret*.json
 *token*.json
+.config/
+.env
+.env.*
 
 # Python cache
 __pycache__/

@@ -10,26 +10,28 @@ ABR Static 8-Hour Sanctuaries — YouTube Data API v3 & Google Drive Sync
 import argparse
 import json
 import os
+import sys
 import time
 from pathlib import Path
 
-from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
-from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
-SCOPES = [
-    "https://www.googleapis.com/auth/youtube.upload",
-    "https://www.googleapis.com/auth/youtube",
-    "https://www.googleapis.com/auth/drive.file",
-    "https://www.googleapis.com/auth/drive.metadata.readonly",
-]
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
 
-OAUTH_DIR = Path.home() / ".config/abr_youtube"
-CLIENT_SECRET_PATH = OAUTH_DIR / "client_secret.json"
-TOKEN_PATH = OAUTH_DIR / "token.json"
+from abr_youtube_auth import (  # noqa: E402
+    CLIENT_SECRET_PATH,
+    OAUTH_DIR,
+    TOKEN_PATH,
+    YOUTUBE_SCOPES,
+    get_youtube_credentials,
+)
+
+SCOPES = list(YOUTUBE_SCOPES)
 DRIVE_CONFIG_PATH = OAUTH_DIR / "drive_target.json"
 
 PLAYLIST_TITLE = "ABR Static 8-Hour Sanctuaries (Zero Speech • No Music)"
@@ -41,22 +43,7 @@ RECEIPT_PATH = Path("output/abr_sanctuaries_sync_receipt.json")
 
 
 def get_credentials() -> Credentials:
-    OAUTH_DIR.mkdir(parents=True, exist_ok=True)
-    creds = None
-    if TOKEN_PATH.exists():
-        creds = Credentials.from_authorized_user_file(str(TOKEN_PATH), SCOPES)
-    if not creds or not creds.valid:
-        if creds and creds.expired and creds.refresh_token:
-            creds.refresh(Request())
-        else:
-            if not CLIENT_SECRET_PATH.exists():
-                raise FileNotFoundError(
-                    f"Missing OAuth client file at {CLIENT_SECRET_PATH}. Place client_secret.json there first."
-                )
-            flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET_PATH), SCOPES)
-            creds = flow.run_local_server(port=0)
-        TOKEN_PATH.write_text(creds.to_json(), encoding="utf-8")
-    return creds
+    return get_youtube_credentials(scopes=SCOPES)
 
 
 def verify_sop_qc(qc_path: Path) -> dict:

@@ -308,17 +308,12 @@ def safe_youtube_title(title: str) -> str:
 
 
 def get_youtube_client() -> Any:
-    from google.auth.transport.requests import Request  # type: ignore
-    from google.oauth2.credentials import Credentials  # type: ignore
-    from googleapiclient.discovery import build  # type: ignore
+    scripts_dir = Path(__file__).resolve().parent.parent / "scripts"
+    if str(scripts_dir) not in sys.path:
+        sys.path.insert(0, str(scripts_dir))
+    from abr_youtube_auth import get_youtube_service  # type: ignore
 
-    if not YT_OAUTH_TOKEN_PATH.exists():
-        raise FileNotFoundError(f"YouTube OAuth token not found at {YT_OAUTH_TOKEN_PATH}")
-    creds = Credentials.from_authorized_user_file(str(YT_OAUTH_TOKEN_PATH), YT_OAUTH_SCOPES)
-    if creds.expired and creds.refresh_token:
-        creds.refresh(Request())
-        YT_OAUTH_TOKEN_PATH.write_text(creds.to_json(), encoding="utf-8")
-    return build("youtube", "v3", credentials=creds)
+    return get_youtube_service(scopes=YT_OAUTH_SCOPES)
 
 
 def upload_video_resumable(

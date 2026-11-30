@@ -360,52 +360,21 @@ def get_google_credentials(
     token_path: Path,
     use_gdrive_cli: bool = False,
 ) -> tuple[Any, bool]:
-    """Authenticate using local OAuth credentials (`client_secret.json` / `token.json`).
+    """Authenticate using unified ~/.config/abr_youtube/ credentials synced with Google Drive.
 
-    Returns `(creds, using_gdrive_cli)`. If `token.json` has YouTube scopes and
-    `gdrive` CLI is available on PATH (or `--use-gdrive-cli` is set), Drive ops
-    automatically use the authenticated `gdrive` CLI while YouTube ops use OAuth.
+    Returns `(creds, using_gdrive_cli)`. Automatically hydrates missing credentials
+    from `ABR_Admin_Credentials_Private` on cold start and syncs refreshed tokens
+    back to Drive in-place.
     """
-    from google.auth.transport.requests import Request  # type: ignore
-    from google.oauth2.credentials import Credentials  # type: ignore
-    from google_auth_oauthlib.flow import InstalledAppFlow  # type: ignore
+    scripts_dir = Path(__file__).resolve().parent / "scripts"
+    if str(scripts_dir) not in sys.path:
+        sys.path.insert(0, str(scripts_dir))
+    from abr_youtube_auth import get_youtube_credentials  # type: ignore
 
     gdrive_available = shutil.which("gdrive") is not None
-    req_scopes = YT_ONLY_SCOPES if use_gdrive_cli else OAUTH_SCOPES
-
-    creds = None
-    if token_path.exists():
-        raw_creds = Credentials.from_authorized_user_file(str(token_path))
-        if raw_creds.has_scopes(OAUTH_SCOPES) and not use_gdrive_cli:
-            creds = raw_creds
-            using_cli = False
-        elif raw_creds.has_scopes(YT_ONLY_SCOPES) and gdrive_available:
-            creds = raw_creds
-            using_cli = True
-        else:
-            print("[OAuth] Existing token is missing required scopes; re-authorizing...")
-            creds = None
-            using_cli = use_gdrive_cli
-    else:
-        using_cli = use_gdrive_cli
-
-    if not creds or not creds.valid:
-        if creds and creds.expired and creds.refresh_token:
-            print(f"[OAuth] Refreshing expired token at {token_path}...")
-            creds.refresh(Request())
-        else:
-            if not client_secret_path.exists():
-                raise FileNotFoundError(
-                    f"OAuth client secret file not found: {client_secret_path}. "
-                    "Pass --client-secret /path/to/client_secret.json or set GOOGLE_CLIENT_SECRET_PATH."
-                )
-            print(f"[OAuth] Running local OAuth flow using {client_secret_path}...")
-            flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), req_scopes)
-            creds = flow.run_local_server(port=0)
-        token_path.parent.mkdir(parents=True, exist_ok=True)
-        token_path.write_text(creds.to_json(), encoding="utf-8")
-        print(f"[OAuth] Saved refreshed credentials to {token_path}")
-
+    using_cli = bool(use_gdrive_cli or gdrive_available)
+    req_scopes = YT_ONLY_SCOPES if using_cli else OAUTH_SCOPES
+    creds = get_youtube_credentials(scopes=req_scopes, sync_drive=gdrive_available)
     return creds, using_cli
 
 
@@ -1031,14 +1000,14 @@ def main() -> int:
     ap.add_argument(
         "--client-secret",
         type=Path,
-        default=Path(os.environ.get("GOOGLE_CLIENT_SECRET_PATH", "client_secret.json")),
-        help="Path to OAuth2 client_secret.json",
+        default=Path.home() / ".config/abr_youtube/client_secret.json",
+        help="Path to OAuth2 client_secret.json (default: ~/.config/abr_youtube/client_secret.json)",
     )
     ap.add_argument(
         "--token",
         type=Path,
-        default=Path(os.environ.get("GOOGLE_OAUTH_TOKEN_PATH", "token.json")),
-        help="Path to OAuth2 token.json (created/refreshed automatically)",
+        default=Path.home() / ".config/abr_youtube/token.json",
+        help="Path to OAuth2 token.json (default: ~/.config/abr_youtube/token.json)",
     )
     ap.add_argument("--work-dir", type=Path, default=DEFAULT_WORK_DIR, help="Local staging directory")
     ap.add_argument(
