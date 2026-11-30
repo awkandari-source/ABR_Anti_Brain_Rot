@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 ABR Static 8-Hour Sanctuaries — YouTube Data API v3 & Google Drive Sync
-- Reads OAuth credentials from /tmp/yt_oauth/ (strictly outside Git)
+- Reads OAuth credentials from ~/.config/abr_youtube/ (strictly outside Git)
 - Enforces ABR-AG-SOP-v2.1 qc_report.json == PASS before any upload
 - Resumable 16 MB chunk upload for 8-hour 1080p MP4 masters
 - Schedules private -> publishAt, binds playlist, syncs to Google Drive baseline folder
@@ -27,7 +27,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/drive.metadata.readonly",
 ]
 
-OAUTH_DIR = Path("/tmp/yt_oauth")
+OAUTH_DIR = Path.home() / ".config/abr_youtube"
 CLIENT_SECRET_PATH = OAUTH_DIR / "client_secret.json"
 TOKEN_PATH = OAUTH_DIR / "token.json"
 DRIVE_CONFIG_PATH = OAUTH_DIR / "drive_target.json"

@@ -273,7 +273,9 @@ def run_dry_run(manifest: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-YT_OAUTH_TOKEN_PATH = Path("/tmp/yt_oauth/token.json")
+YT_OAUTH_DIR = Path.home() / ".config/abr_youtube"
+YT_OAUTH_CLIENT_SECRET_PATH = YT_OAUTH_DIR / "client_secret.json"
+YT_OAUTH_TOKEN_PATH = YT_OAUTH_DIR / "token.json"
 YT_OAUTH_SCOPES = [
     "https://www.googleapis.com/auth/youtube",
     "https://www.googleapis.com/auth/youtube.upload",
