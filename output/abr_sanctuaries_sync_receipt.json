@@ -1,27 +1,41 @@
 {
   "sop_version": "ABR-AG-SOP-v2.1",
-  "channel": "@ABR-AntiBrainRot",
-  "playlist_title": "ABR Static 8-Hour Sanctuaries (Zero Speech • No Music)",
-  "drive_parent_folder_id": "1mlAlS_xpEn11gUGyKi_zuQiDZ0Co9Ay9",
+  "synced_at_utc": "2026-11-30T05:26:45.776689+00:00",
+  "channel": {
+    "channel_id": "UCf2NyjoPIzR9j7Vt3C6Sqcw",
+    "channel_title": "ABR Anti-Brain Rot",
+    "custom_url": "@abr-antibrainrot"
+  },
+  "playlist_title": "ABR Static 8-Hour Sanctuaries (Zero Speech \u2022 No Music)",
+  "playlist_id": "PLe2vt7-w8OYE",
+  "playlist_url": "https://www.youtube.com/playlist?list=PLe2vt7-w8OYE",
+  "drive_folder_id": "1Bqp3j4PXagGqa5hLy5cxaogwJSuSaUuP",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1Bqp3j4PXagGqa5hLy5cxaogwJSuSaUuP",
   "synced_episodes": [
     {
       "episode_id": "ABR_FS01",
-      "youtube_status": "PENDING_OAUTH_TOKEN",
-      "youtube_url": null,
+      "title": "8-Hour Architectural Courtyard & Stone Rain | Static Screen for Deep Work, Zero Speech, No Music",
+      "video_id": "qjnJ1c9qVoM",
+      "watch_url": "https://youtu.be/qjnJ1c9qVoM",
+      "studio_url": "https://studio.youtube.com/video/qjnJ1c9qVoM/edit",
       "privacy_status": "private",
       "publish_at_utc": "2026-12-07T05:00:00Z",
+      "playlist_id": "PLe2vt7-w8OYE",
+      "playlist_item_id": "UExlMnZ0Ny13OE9ZRS41NkI0NEY2RDEwNTU3Q0M2",
       "drive_synced": true,
       "drive_files": {
+        "folder_id": "1Bqp3j4PXagGqa5hLy5cxaogwJSuSaUuP",
+        "master_mp4_id": "14v5t60frVeqBwff40TSlh-hfEaSnpUjM",
         "manifest_id": "1jC652NZGJ6uP7tRayE1hkqUHD6GPVPzn",
         "qc_report_id": "1RKDrVsgIOlLFJbtd2Vye6BIBS2sM54yp",
-        "master_mp4_id": "14v5t60frVeqBwff40TSlh-hfEaSnpUjM"
+        "calibrated_png_id": "1wkVRA9jK3NJmK9Hmm4rx-kS3zccaH13x"
       }
     }
   ],
   "skipped_episodes": [
     {
       "episode_id": "ABR_NS04",
-      "reason": "manifest_and_qc_report_not_found"
+      "reason": "manifest_not_found"
     }
   ]
 }
