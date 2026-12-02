@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-11-29T11:51:22.242536+00:00",
+  "updated_utc": "2026-12-02T17:10:02.644753+00:00",
   "quota_controller": {
     "daily_cap": 10000,
     "soft_cap": 9200,
-    "units_used": 8500,
-    "units_remaining": 700
+    "units_used": 1980,
+    "units_remaining": 7220
   },
   "assets": {
     "ABR_SH_Washi_45s": {
@@ -62,6 +62,21 @@
       ],
       "playlist_bound": true,
       "thumbnail_bound": true
+    },
+    "SH03_E04_JumpCutEyes_45s": {
+      "state": "LIVE_PUBLIC",
+      "youtube_video_id": "fS1Z_COGvqE",
+      "youtube_url": "https://youtu.be/fS1Z_COGvqE",
+      "replaced_old_video_id": "1l0pxEg5Xns",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "publish_at_utc": "2026-12-02T17:10:02Z",
+      "playlist_ids": [
+        "PLE5VILKVuGks",
+        "PLUt7V0-ta200",
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": false
     }
   }
 }
