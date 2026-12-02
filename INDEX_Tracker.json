@@ -1,10 +1,13 @@
 {
-  "updated_utc": "2026-12-02T17:10:02.644753+00:00",
+  "updated_utc": "2026-12-02T19:07:48.724321+00:00",
   "quota_controller": {
     "daily_cap": 10000,
     "soft_cap": 9200,
-    "units_used": 1980,
-    "units_remaining": 7220
+    "sweeper_reserve": 800,
+    "units_used": 8643,
+    "units_remaining_below_soft_cap": 557,
+    "units_remaining": 557,
+    "quota_date_utc": "2026-12-02"
   },
   "assets": {
     "ABR_SH_Washi_45s": {
@@ -20,48 +23,80 @@
       "thumbnail_bound": false
     },
     "MS03_S03_E01": {
-      "state": "API_SCHEDULED",
-      "youtube_video_id": "ltUTyuAFvig",
-      "youtube_url": "https://youtu.be/ltUTyuAFvig",
-      "publish_at_utc": "2027-01-02T15:00:00Z",
-      "playlist_ids": [
-        "PLSpo6LDB5RsE"
-      ],
-      "playlist_bound": true,
-      "thumbnail_bound": true
-    },
-    "MS03_S03_E02": {
-      "state": "API_SCHEDULED",
-      "youtube_video_id": "dFUSECaJT2c",
-      "youtube_url": "https://youtu.be/dFUSECaJT2c",
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "ltUTyuAFvig",
+      "old_video_deferral_state": "PRIVATE_DEFERRED_2027-12-31T15:00:00Z",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
       "publish_at_utc": "2027-01-09T15:00:00Z",
       "playlist_ids": [
+        "PLeHDZfHy-UxM",
         "PLSpo6LDB5RsE"
       ],
-      "playlist_bound": true,
-      "thumbnail_bound": true
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1_7Ro0KVFCeVN7G6s9IST0j3r4b5xN4l6",
+      "drive_master_file_id": "1gP4z1OfvKRRxMD96xJTamxH1Cms-B_Yo",
+      "qc_passed": true
     },
-    "MS03_S03_E03": {
-      "state": "API_SCHEDULED",
-      "youtube_video_id": "aWDQPhG2Hx0",
-      "youtube_url": "https://youtu.be/aWDQPhG2Hx0",
+    "MS03_S03_E02": {
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "dFUSECaJT2c",
+      "old_video_deferral_state": "PRIVATE_DEFERRED_2027-12-31T15:00:00Z",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
       "publish_at_utc": "2027-01-16T15:00:00Z",
       "playlist_ids": [
+        "PLeHDZfHy-UxM",
         "PLSpo6LDB5RsE"
       ],
-      "playlist_bound": true,
-      "thumbnail_bound": true
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1_7Ro0KVFCeVN7G6s9IST0j3r4b5xN4l6",
+      "drive_master_file_id": "1tdOWDDlFwJlXPygQkXXJqcRy7hSIsiNV",
+      "qc_passed": true
     },
-    "MS03_S03_E04": {
-      "state": "API_SCHEDULED",
-      "youtube_video_id": "VxZpJ9Sc-xk",
-      "youtube_url": "https://youtu.be/VxZpJ9Sc-xk",
+    "MS03_S03_E03": {
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "aWDQPhG2Hx0",
+      "old_video_deferral_state": "PRIVATE_DEFERRED_2027-12-31T15:00:00Z",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
       "publish_at_utc": "2027-01-23T15:00:00Z",
       "playlist_ids": [
+        "PLeHDZfHy-UxM",
         "PLSpo6LDB5RsE"
       ],
-      "playlist_bound": true,
-      "thumbnail_bound": true
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1_7Ro0KVFCeVN7G6s9IST0j3r4b5xN4l6",
+      "drive_master_file_id": "1dB2jrsxgA059UC9uLQ9EyFcvAya-PvVj",
+      "qc_passed": true
+    },
+    "MS03_S03_E04": {
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "VxZpJ9Sc-xk",
+      "old_video_deferral_state": "PRIVATE_NO_PUBLISH_AT",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2027-01-30T15:00:00Z",
+      "playlist_ids": [
+        "PLeHDZfHy-UxM",
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1_7Ro0KVFCeVN7G6s9IST0j3r4b5xN4l6",
+      "drive_master_file_id": "19KkzZmTRo0dZXZZ_r3MKWIfym7U5X9sV",
+      "qc_passed": true
     },
     "SH03_E04_JumpCutEyes_45s": {
       "state": "LIVE_PUBLIC",
@@ -77,6 +112,106 @@
       ],
       "playlist_bound": true,
       "thumbnail_bound": false
+    },
+    "MS03_E01": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "eFNzr-XMotA",
+      "youtube_url": "https://youtu.be/eFNzr-XMotA",
+      "replaced_old_video_id": "eJQauAI0MHc",
+      "old_video_action": "PERMANENTLY_DELETED",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2026-12-05T15:00:00Z",
+      "playlist_ids": [
+        "PLON_lr40Sp2Q",
+        "PLSpo6LDB5RsE",
+        "PLeHDZfHy-UxM"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true,
+      "drive_folder_id": "1-6LQDD-9v_Wekbh_vs34Z91g4Nu_lWkx",
+      "drive_master_file_id": "1da8vhmI1pleIhmo7XEwsWM1TyPgCmFYu",
+      "qc_passed": true
+    },
+    "MS03_E02": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "BTMAqEESgEs",
+      "youtube_url": "https://youtu.be/BTMAqEESgEs",
+      "replaced_old_video_id": "AsAd6O7bm3o",
+      "old_video_action": "PERMANENTLY_DELETED",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2026-12-12T15:00:00Z",
+      "playlist_ids": [
+        "PLON_lr40Sp2Q",
+        "PLSpo6LDB5RsE",
+        "PLeHDZfHy-UxM"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true,
+      "drive_folder_id": "1y5UKgGizJjaugwWlfTcpZGFvbgKi_GuB",
+      "drive_master_file_id": "1HCwiLyzJd-ls2gb6Uu1w2MZ-OQ1UCD2j",
+      "qc_passed": true
+    },
+    "MS03_E03": {
+      "state": "API_SCHEDULED",
+      "youtube_video_id": "Yb8_YN5RGrA",
+      "youtube_url": "https://youtu.be/Yb8_YN5RGrA",
+      "replaced_old_video_id": "rTHJrCQMC9s",
+      "old_video_action": "PERMANENTLY_DELETED",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2026-12-19T15:00:00Z",
+      "playlist_ids": [
+        "PLON_lr40Sp2Q",
+        "PLSpo6LDB5RsE",
+        "PLeHDZfHy-UxM"
+      ],
+      "playlist_bound": true,
+      "thumbnail_bound": true,
+      "drive_folder_id": "17ZGiQaGPgERJq5eXdfl4bnj3s-dBDWpZ",
+      "drive_master_file_id": "13SQZl5aUmlfV5KIqVVnlsJOm_u40TDxi",
+      "qc_passed": true
+    },
+    "MS03_E04": {
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "KTVac3tBjsU",
+      "old_video_deferral_state": "PRIVATE_DEFERRED_2027-12-31T15:00:00Z",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2026-12-26T15:00:00Z",
+      "playlist_ids": [
+        "PLeHDZfHy-UxM",
+        "PLON_lr40Sp2Q",
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1vx0kPKtsfOHmLJIxAUbX4y-SJOxEIOCQ",
+      "drive_master_file_id": "1EFdNViwIL2Tr6U0IRSNqGI0pngBA3GKu",
+      "qc_passed": true
+    },
+    "MS03_E05": {
+      "state": "STAGED_FOR_POST_QUOTA_RESET",
+      "youtube_video_id": null,
+      "youtube_url": null,
+      "pending_replace_old_video_id": "oikmUdhL5AA",
+      "old_video_deferral_state": "PRIVATE_DEFERRED_2027-12-31T15:00:00Z",
+      "audio_engine": "gemini-3.8-flash-tts (Charon)",
+      "visual_mode": "100%_STATIC_ZERO_MOTION",
+      "publish_at_utc": "2027-01-02T15:00:00Z",
+      "playlist_ids": [
+        "PLeHDZfHy-UxM",
+        "PLON_lr40Sp2Q",
+        "PLSpo6LDB5RsE"
+      ],
+      "playlist_bound": false,
+      "thumbnail_bound": false,
+      "drive_folder_id": "1-giORU5YeiIgdvV8ZpC5AHf-2JTjSvzK",
+      "drive_master_file_id": "1hcQm4Tg6l8z0wGV6DpwqIJW6ijKq39tX",
+      "qc_passed": true
     }
   }
 }
